@@ -1,0 +1,117 @@
+ld: Ingyenes játékra hangoló program Windowsra és Linuxra. 188 beállítás, mérések, BIOS-teendők, és minden módosítás visszavonható.
+n1: Mit tud
+n3: Géptest
+n4: Kérdések
+dl: Letöltés
+h1: Hangold játékra a géped, és vonj vissza bármit
+hs: A KhetaFPS átállítja, ami a játék elől veszi el az erőt. Minden régi értéket elment, így egy kattintással visszaléphetsz.
+h2: Kipróbálom a géptestet
+tr: A te képernyőd most: {hz} Hz, {ms} ms képkockánként
+p1: Minden visszavonható
+p1s: Egyenként is, egyben is. Ha újraindítás után nem erősíted meg, hogy minden jó, magától visszaáll.
+p2: Előre látod, mi változik
+p2s: Minden beállításnál ott a pontos érték, a kockázat, és hogy bizonyított-e a hatása.
+p3: A csalásvédelemhez nem nyúl
+p3s: Nem módosítja a játékok programját és memóriáját. A vírusvédelmet, a tűzfalat és a frissítéseket sem kapcsolja ki.
+p4: Nem gyűjt adatot
+p4s: Nincs fiók, nincs regisztráció. A beállításaid a gépeden maradnak.
+k0: Nézd meg belülről
+f0: Mi van benne
+f1: 188 windowsos beállítás tíz területen, három kész profillal. Linuxon 13.
+f2: Játék közben hátrébb sorolja a háttérprogramokat, a végén mindent visszaállít.
+f3: FPS, 1% low, késleltetés és időzítő mérése, előtte és utána.
+f4: Megkeresi, ami visszafogja a géped, például a rosszul futó memóriát vagy a túl alacsony képfrissítést.
+f5: Teendőlista az alaplapodhoz. A BIOS-ba nem ír, csak megmutatja, mit érdemes átállítani.
+f6: Ping, csomagvesztés, szerverrégiók és a leggyorsabb DNS.
+f7: Ideiglenes fájlok, automatikusan induló programok és előre telepített appok.
+f8: Minden lépés listában, a régi értékkel. Akkor is működik, ha a program már nem indul el.
+s0: Négy lépés az első játékig
+s1: Töltsd le
+s1s: Egyetlen fájl, telepíteni sem kell.
+s2: Ellenőrizd a gépet
+s2s: Kiderül, mi fogja vissza, és mit érdemes a BIOS-ban átállítani.
+s3: Válassz profilt
+s3s: Kezdd a kiegyensúlyozottal, és nézd át a listát, mielőtt alkalmazod.
+s4: Mérd meg
+s4s: Mérj előtte és utána ugyanabban a jelenetben. Ha nem segített, vond vissza.
+c0: Mit lát a böngésző a gépedből
+cs: Öt másodperces mérés. Az eredmény a gépeden marad, sehová nem küldjük el.
+cb: Géptest indítása
+c1: Képfrissítés
+c2: Leghosszabb képkocka
+c3: Processzorszálak
+c4: Memória
+c5: Videokártya
+c6: Kijelző
+cn: A böngésző nem árulja el
+ca: Ha a monitorod többet tud 60 Hz-nél, állítsd át a kijelző speciális beállításainál.
+co: A képfrissítés rendben van. A többit a program Gép ellenőrzése oldala nézi meg.
+cl: A mérés alatt volt akadás. Zárd be a többi lapot, és mérj újra.
+d0: Ingyenes
+ds: Nincs előfizetés, nincs fizetős változat, nincs reklám.
+dw: A Windows figyelmeztethet, hogy a kiadó ismeretlen, mert a program nincs digitálisan aláírva. Letöltés után összevetheted az ellenőrző összeget.
+d1: Ellenőrző összeg (SHA-256)
+t0: Négy dolog, amit program nélkül is megnézhetsz
+t1: Fut-e teljes sebességen a memória
+t1s: Sok gépben a gyári alapértéken jár. A BIOS-ban az XMP vagy az EXPO kapcsolja a dobozra írt sebességre.
+t2: Be van-e kapcsolva a Resizable BAR
+t2s: Sok újabb videokártya tudja, és egyes játékokban érezhető. A BIOS-ban és a driverben is engedélyezni kell.
+t3: A jó kimenetben van-e a monitor
+t3s: Ha a kábel az alaplapba megy, a játék a gyengébb, beépített grafikát használhatja.
+t4: Nem melegszik-e túl a gép
+t4s: Ha az FPS negyedóra után esik, gyakran a hő az oka. A portalanítás többet érhet bármelyik beállításnál.
+q0: Gyakori kérdések
+q1: Mennyivel lesz több FPS-em?
+a1: Ezt előre senki nem tudja megmondani. Rendben tartott gépen kevés a különbség, rosszul beállítotton nagy is lehet. Ezért van benne mérés.
+q2: Kitilthatnak miatta?
+a2: A program nem nyúl a játékok memóriájához, programfájljaihoz és a csalásvédelemhez. A játékok szabályait a kiadók írják, ezért garanciát senki nem adhat.
+q3: Mi van, ha valami elromlik?
+a3: A Visszavonás oldalon egyenként vagy egyben visszaállíthatod. Ha a Windows el sem indul rendesen, 15 perc után az automatikus visszavonás lép közbe, a mentőfájl pedig program nélkül is működik.
+q4: Miért kér rendszergazdai jogot?
+a4: A rendszerbeállításokat csak így lehet módosítani. Nézelődni és mérni nélküle is lehet.
+q5: Terheli a gépet játék közben?
+a5: Alig. A tálcán nem méri a gépet, és takarékos módban fut.
+q6: Milyen rendszeren fut?
+a6: Windows 10 és 11, Arch Linux és rokonai, valamint Debian 13 vagy újabb.
+ft: A KhetaFPS független program. Nem áll kapcsolatban a Microsofttal, az NVIDIA-val vagy bármelyik játékkiadóval.
+ln: Nyelv
+hm: Kezdőlap
+up: Hatályos: {d}
+at: Általános szerződési feltételek
+b1: Mire vonatkozik
+b1s: Ezek a feltételek a KhetaFPS programra és erre a weboldalra érvényesek. A program letöltésével vagy használatával elfogadod őket. Ha nem értesz egyet velük, ne használd a programot.
+b2: Használat
+b2s: A program ingyenes. Bármelyik saját gépeden használhatod, és változatlanul, ingyen továbbadhatod. Nem árulhatod, és módosított változatot nem terjeszthetsz KhetaFPS néven. Más gépén csak a tulajdonos engedélyével használd.
+b3: Mit csinál a program
+b3s: A rendszer olyan beállításait módosítja, amelyeket te választasz ki. A Játék mód magától is elindulhat, ha a listádra vett játék fut; ezt kikapcsolhatod.
+b4: Mentés és visszavonás
+b4s: A program minden módosítás előtt elmenti a régi értéket. Ez nem helyettesíti a fájljaid biztonsági mentését, arról neked kell gondoskodnod. A törölt ideiglenes fájlok és az eltávolított alkalmazások nem állíthatók vissza a Visszavonás oldalon.
+b5: Nincs ígért eredmény
+b5s: Az eredmény a géptől, a játéktól és a driverektől függ. Nem vállalunk garanciát több FPS-re vagy kisebb késleltetésre.
+b6: Kockázatok
+b6s: A figyelmeztetéssel jelölt beállítások, a BIOS módosítása és a teljesítménykorlát átállítása instabilitást okozhat, és érintheti a gép garanciáját. Ezekről te döntesz.
+b7: Játékok és csalásvédelem
+b7s: A program nem módosítja a játékok programfájljait, memóriáját és a csalásvédelmet. A játék saját beállításfájlját csak akkor írja át, ha ezt választod. A játékok szabályait te tartod be, a kiadók döntéseiért nem felelünk.
+b8: Mások termékei
+b8s: A Windows, az NVIDIA, a PresentMon és a többi említett név a tulajdonosaiké. Azokra a saját feltételeik érvényesek.
+b9: Felelősség
+b9s: A programot jelenlegi állapotában adjuk. A törvény által megengedett mértékig nem felelünk a használatából eredő károkért, például adatvesztésért vagy kiesett időért. Ez nem korlátozza a felelősséget ott, ahol a törvény ezt tiltja, így szándékos vagy súlyosan gondatlan károkozásnál, és nem érinti a fogyasztói jogaidat.
+b10: Változások
+b10s: A programot és a feltételeket módosíthatjuk, vagy a terjesztést megszüntethetjük. A módosított feltételek a közzétételük után letöltött változatokra érvényesek.
+b11: Irányadó jog
+b11s: A magyar jog az irányadó. Ha fogyasztóként más országban élsz, az ottani kötelező védelem is megillet. Eltérés esetén a magyar szöveg számít.
+vt: Adatvédelem
+v1: A program
+v1s: Nem gyűjt és nem küld adatot rólad, és nincs benne fiók. A beállításaid, a méréseid és a visszavonási napló a gépeden maradnak.
+v2: Hálózati mérések
+v2s: Csak akkor használ internetet, ha hálózati mérést indítasz. Ilyenkor nyilvános kiszolgálókhoz kapcsolódik, például a Cloudflare sebességmérőjéhez és DNS-kiszolgálókhoz. Ezek látják az IP-címedet.
+v3: Ez a weboldal
+v3s: Nem használ sütit, látogatásmérést és reklámot. A választott nyelvet a böngésződ jegyzi meg. A géptest a böngésződben fut, az eredménye nem hagyja el a gépedet.
+v4: Tárhely
+v4s: Az oldalt kiszolgáló tárhelyszolgáltató technikai okból naplózhatja az IP-címedet és a kért oldalakat. Erre a szolgáltató saját adatvédelmi szabályai érvényesek.
+e0: Az átlag FPS elhallgatja az akadást
+es: Mindkét sáv ugyanannyi képkockát rajzol másodpercenként. A felsőben néhány késik, és ezt érzed akadásnak. A KhetaFPS ezért az 1% low értéket is méri.
+e1: Egyenetlen képkockák
+e2: Egyenletes képkockák
+e3: Lejátszás újra
+e4: Szemléltető animáció, nem mérési eredmény

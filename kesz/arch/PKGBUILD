@@ -1,0 +1,20 @@
+pkgname=khetafps
+pkgver=1.3.0
+pkgrel=1
+pkgdesc="Tune the PC for games, with full undo"
+arch=('any')
+license=('custom')
+depends=('python' 'pyside6' 'python-psutil' 'polkit' 'ttf-font')
+optdepends=('gamemode: faster mode while playing' 'mangohud: FPS display and measuring' 'noto-fonts-cjk: Chinese text')
+source=('khetafps.py' 'khetafps.desktop' 'khetafps.sh' 'khetafps.png')
+sha256sums=('3f2389827709e4d48877b061b0c34ee37f03481ed9d64f25910835036fd81193'
+            '25c5b86c224018d6e3d27712ba9d4c327ea090cd4a15e62660d0369568c6fdd8'
+            '4e875d23bb0a51cedc35010c2aae7e728c856a4149adf8b982f9210e91cccd0f'
+            'a5f2d9a5b04c1b43c724db5568139a7040287189c4ddbf793a5ff39ba4a53240')
+
+package() {
+  install -Dm644 khetafps.py "$pkgdir/usr/share/khetafps/khetafps.py"
+  install -Dm755 khetafps.sh "$pkgdir/usr/bin/khetafps"
+  install -Dm644 khetafps.desktop "$pkgdir/usr/share/applications/khetafps.desktop"
+  install -Dm644 khetafps.png "$pkgdir/usr/share/icons/hicolor/256x256/apps/khetafps.png"
+}

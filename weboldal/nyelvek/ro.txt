@@ -1,0 +1,117 @@
+ld: Program gratuit care reglează Windows și Linux pentru jocuri. 188 de setări, măsurători, listă pentru BIOS, iar orice modificare poate fi anulată.
+n1: Funcții
+n3: Test PC
+n4: Întrebări
+dl: Descarcă
+h1: Reglează-ți PC-ul pentru jocuri și anulează orice
+hs: KhetaFPS schimbă ce îi ia din putere jocului tău. Salvează fiecare valoare veche, așa că revii cu un clic.
+h2: Încearcă testul PC
+tr: Ecranul tău acum: {hz} Hz, {ms} ms pe cadru
+p1: Totul poate fi anulat
+p1s: Pe rând sau deodată. Dacă după repornire nu confirmi că totul e bine, revine singur.
+p2: Vezi dinainte ce se schimbă
+p2s: Fiecare setare arată valoarea exactă, riscul și dacă efectul este dovedit.
+p3: Nu atinge anti-cheat-ul
+p3s: Nu modifică programele jocurilor și nici memoria lor. Nu oprește nici antivirusul, firewallul sau actualizările.
+p4: Nu adună date
+p4s: Fără cont, fără înregistrare. Setările tale rămân pe PC-ul tău.
+k0: Vezi cum arată
+f0: Ce conține
+f1: 188 de setări Windows în zece domenii, cu trei profiluri gata făcute. 13 pe Linux.
+f2: În timpul jocului trece programele din fundal în plan secund, iar la final reface tot.
+f3: Măsoară FPS, 1% low, latența și temporizatorul, înainte și după.
+f4: Găsește ce îți ține PC-ul pe loc, de exemplu memorie lentă sau o rată de reîmprospătare prea mică.
+f5: O listă de făcut pentru placa ta de bază. Nu scrie niciodată în BIOS, doar arată ce merită schimbat.
+f6: Ping, pierdere de pachete, regiuni de servere și cel mai rapid DNS.
+f7: Fișiere temporare, programe care pornesc cu sistemul și aplicații preinstalate.
+f8: Fiecare pas într-o listă, cu valoarea veche. Merge și dacă programul nu mai pornește.
+s0: Patru pași până la primul joc
+s1: Descarcă-l
+s1s: Un singur fișier, nimic de instalat.
+s2: Verifică PC-ul
+s2s: Vezi ce îl ține pe loc și ce merită schimbat în BIOS.
+s3: Alege un profil
+s3s: Începe cu Echilibrat și citește lista înainte să o aplici.
+s4: Măsoară
+s4s: Măsoară înainte și după în aceeași scenă. Dacă nu a ajutat, anulează.
+c0: Ce vede browserul din PC-ul tău
+cs: O măsurătoare de cinci secunde. Rezultatul rămâne pe PC-ul tău, nu îl trimitem nicăieri.
+cb: Pornește testul
+c1: Rată de reîmprospătare
+c2: Cel mai lung cadru
+c3: Fire de execuție
+c4: Memorie
+c5: Placă video
+c6: Ecran
+cn: Browserul nu spune
+ca: Dacă monitorul poate mai mult de 60 Hz, schimbă în setările avansate de afișare.
+co: Rata de reîmprospătare e în regulă. Restul îl verifică pagina de verificare din program.
+cl: În timpul măsurătorii a fost o sacadare. Închide celelalte file și măsoară din nou.
+d0: Gratuit
+ds: Fără abonament, fără versiune plătită, fără reclame.
+dw: Windows poate avertiza că editorul este necunoscut, pentru că programul nu e semnat digital. După descărcare poți compara suma de control.
+d1: Sumă de control (SHA-256)
+t0: Patru lucruri de verificat fără niciun program
+t1: Merge memoria la viteza maximă?
+t1s: În multe PC-uri rămâne la valoarea implicită. XMP sau EXPO din BIOS o trece la viteza scrisă pe cutie.
+t2: Este pornit Resizable BAR?
+t2s: Multe plăci mai noi îl au, iar unele jocuri câștigă. Trebuie permis în BIOS și în driver.
+t3: Este monitorul în portul potrivit?
+t3s: Dacă merge cablul în placa de bază, jocul poate folosi grafica integrată, mai slabă.
+t4: Se încălzește prea tare PC-ul?
+t4s: Dacă FPS-ul scade după un sfert de oră, adesea căldura e cauza. Curățarea prafului poate ajuta mai mult decât orice setare.
+q0: Întrebări frecvente
+q1: Cu cât crește FPS-ul?
+a1: Nimeni nu poate spune dinainte. Pe un PC îngrijit diferența e mică, pe unul prost reglat poate fi mare. De aceea are măsurătoare inclusă.
+q2: Pot primi ban pentru asta?
+a2: Programul nu atinge memoria jocurilor, fișierele lor de program sau anti-cheat-ul. Regulile le scriu editorii, așa că nimeni nu poate garanta.
+q3: Dacă merge ceva prost?
+a3: Pe pagina de anulare revii pe rând sau deodată. Dacă Windows nu pornește corect, după 15 minute intervine anularea automată, iar fișierul de salvare merge fără program.
+q4: De ce cere drepturi de administrator?
+a4: Setările sistemului se pot schimba doar așa. Poți să te uiți și să măsori și fără ele.
+q5: Încarcă PC-ul în timpul jocului?
+a5: Aproape deloc. În zona de notificare nu monitorizează PC-ul și rulează în mod economic.
+q6: Pe ce sisteme merge?
+a6: Windows 10 și 11, Arch Linux și înrudite, precum și Debian 13 sau mai nou.
+ft: KhetaFPS este un program independent. Nu are legătură cu Microsoft, NVIDIA sau vreun editor de jocuri.
+ln: Limbă
+hm: Pagina principală
+up: În vigoare din: {d}
+at: Condiții de utilizare
+b1: La ce se referă
+b1s: Aceste condiții se aplică programului KhetaFPS și acestui site. Descărcând sau folosind programul le accepți. Dacă nu ești de acord, nu folosi programul.
+b2: Utilizare
+b2s: Programul este gratuit. Îl poți folosi pe toate calculatoarele tale și îl poți da mai departe nemodificat și gratuit. Nu îl poți vinde și nu poți distribui o versiune modificată sub numele KhetaFPS. Pe calculatorul altcuiva folosește-l doar cu acordul proprietarului.
+b3: Ce face programul
+b3s: Schimbă setările de sistem pe care le alegi tu. Modul joc poate porni singur când rulează un joc din lista ta; poți opri asta.
+b4: Salvare și anulare
+b4s: Programul salvează valoarea veche înainte de fiecare modificare. Asta nu înlocuiește o copie de rezervă a fișierelor, de care trebuie să ai grijă tu. Fișierele temporare șterse și aplicațiile eliminate nu pot fi recuperate pe pagina de anulare.
+b5: Niciun rezultat promis
+b5s: Rezultatul depinde de PC, de joc și de drivere. Nu garantăm FPS mai mare sau latență mai mică.
+b6: Riscuri
+b6s: Setările marcate cu avertisment, modificările din BIOS și limita de putere pot provoca instabilitate și pot afecta garanția. Decizia îți aparține.
+b7: Jocuri și anti-cheat
+b7s: Programul nu modifică fișierele de program ale jocurilor, memoria lor sau anti-cheat-ul. Fișierul de setări al unui joc îl schimbă doar dacă alegi asta. Respectarea regulilor jocurilor ține de tine, iar pentru deciziile editorilor nu răspundem.
+b8: Produsele altora
+b8s: Windows, NVIDIA, PresentMon și celelalte nume aparțin proprietarilor lor. Pentru ele se aplică propriile condiții.
+b9: Răspundere
+b9s: Programul este oferit așa cum este. În măsura permisă de lege nu răspundem pentru pagubele produse prin folosire, cum ar fi pierderea de date sau de timp. Asta nu limitează răspunderea acolo unde legea interzice, de exemplu la intenție sau culpă gravă, și nu îți afectează drepturile de consumator.
+b10: Modificări
+b10s: Putem schimba programul și aceste condiții sau putem opri distribuirea. Condițiile modificate se aplică versiunilor descărcate după publicarea lor.
+b11: Legea aplicabilă
+b11s: Se aplică legea maghiară. Dacă ești consumator într-o altă țară, păstrezi și protecția obligatorie de acolo. La diferențe contează textul maghiar.
+vt: Confidențialitate
+v1: Programul
+v1s: Nu adună și nu trimite date despre tine și nu are conturi. Setările, măsurătorile și jurnalul de anulare rămân pe PC-ul tău.
+v2: Măsurători de rețea
+v2s: Folosește internetul doar când pornești o măsurătoare de rețea. Atunci se conectează la servere publice, precum testul de viteză Cloudflare și servere DNS. Acestea îți văd adresa IP.
+v3: Acest site
+v3s: Nu folosește cookie-uri, măsurarea vizitelor sau reclame. Browserul ține minte limba aleasă. Testul PC rulează în browser, iar rezultatul nu pleacă de pe PC-ul tău.
+v4: Găzduire
+v4s: Firma care găzduiește site-ul poate înregistra din motive tehnice adresa ta IP și paginile cerute. Pentru asta se aplică propria ei politică de confidențialitate.
+e0: FPS-ul mediu ascunde sacadările
+es: Ambele benzi desenează la fel de multe cadre pe secundă. În cea de sus câteva întârzie, iar tu le simți ca sacadări. De aceea KhetaFPS măsoară și 1% low.
+e1: Cadre neuniforme
+e2: Cadre uniforme
+e3: Redă din nou
+e4: O ilustrație, nu un rezultat măsurat

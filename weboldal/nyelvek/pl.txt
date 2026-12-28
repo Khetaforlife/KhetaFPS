@@ -1,0 +1,117 @@
+ld: Darmowy program do dostrajania Windowsa i Linuksa pod gry. 188 ustawień, pomiary, lista zadań BIOS, a każdą zmianę można cofnąć.
+n1: Funkcje
+n3: Test komputera
+n4: Pytania
+dl: Pobierz
+h1: Dostrój komputer do gier i cofnij, co zechcesz
+hs: KhetaFPS zmienia to, co odbiera moc Twojej grze. Zapisuje każdą starą wartość, więc wrócisz do niej jednym kliknięciem.
+h2: Wypróbuj test komputera
+tr: Twój ekran teraz: {hz} Hz, {ms} ms na klatkę
+p1: Wszystko można cofnąć
+p1s: Pojedynczo albo naraz. Jeśli po restarcie nie potwierdzisz, że jest dobrze, zmiany cofną się same.
+p2: Widzisz, co się zmieni
+p2s: Przy każdym ustawieniu jest dokładna wartość, ryzyko i informacja, czy działanie jest potwierdzone.
+p3: Nie rusza ochrony przed oszustami
+p3s: Nie zmienia programów gier ani ich pamięci. Nie wyłącza też antywirusa, zapory ani aktualizacji.
+p4: Nie zbiera danych
+p4s: Bez konta i rejestracji. Twoje ustawienia zostają na Twoim komputerze.
+k0: Zajrzyj do środka
+f0: Co zawiera
+f1: 188 ustawień Windows w dziesięciu obszarach i trzy gotowe profile. Na Linuksie 13.
+f2: Podczas gry odsuwa programy w tle, a na końcu wszystko przywraca.
+f3: Mierzy FPS, 1% low, opóźnienie i zegar, przed i po.
+f4: Znajduje to, co hamuje komputer, na przykład wolną pamięć lub zbyt niskie odświeżanie.
+f5: Lista zadań dla Twojej płyty głównej. Nigdy nie zapisuje w BIOS-ie, tylko pokazuje, co warto zmienić.
+f6: Ping, utrata pakietów, regiony serwerów i najszybszy DNS.
+f7: Pliki tymczasowe, programy startujące z systemem i preinstalowane aplikacje.
+f8: Każdy krok na liście ze starą wartością. Działa nawet wtedy, gdy program już się nie uruchamia.
+s0: Cztery kroki do pierwszej gry
+s1: Pobierz
+s1s: Jeden plik, bez instalacji.
+s2: Sprawdź komputer
+s2s: Zobaczysz, co go hamuje i co warto zmienić w BIOS-ie.
+s3: Wybierz profil
+s3s: Zacznij od Zrównoważonego i przejrzyj listę, zanim ją zastosujesz.
+s4: Zmierz
+s4s: Mierz przed i po w tej samej scenie. Jeśli nie pomogło, cofnij.
+c0: Co przeglądarka widzi z Twojego komputera
+cs: Pomiar trwa pięć sekund. Wynik zostaje na Twoim komputerze, nigdzie go nie wysyłamy.
+cb: Rozpocznij test
+c1: Częstotliwość odświeżania
+c2: Najdłuższa klatka
+c3: Wątki procesora
+c4: Pamięć
+c5: Karta graficzna
+c6: Ekran
+cn: Przeglądarka tego nie podaje
+ca: Jeśli monitor obsługuje więcej niż 60 Hz, zmień to w zaawansowanych ustawieniach ekranu.
+co: Odświeżanie jest w porządku. Resztę sprawdza strona kontroli komputera w programie.
+cl: Podczas pomiaru wystąpiło przycięcie. Zamknij inne karty i zmierz ponownie.
+d0: Za darmo
+ds: Bez abonamentu, bez płatnej wersji, bez reklam.
+dw: Windows może ostrzec o nieznanym wydawcy, bo program nie jest podpisany cyfrowo. Po pobraniu możesz porównać sumę kontrolną.
+d1: Suma kontrolna (SHA-256)
+t0: Cztery rzeczy, które sprawdzisz bez żadnego programu
+t1: Czy pamięć działa z pełną prędkością?
+t1s: W wielu komputerach działa z wartością domyślną. XMP lub EXPO w BIOS-ie przełącza ją na prędkość z opakowania.
+t2: Czy Resizable BAR jest włączony?
+t2s: Obsługuje go wiele nowszych kart, a niektóre gry na tym zyskują. Trzeba go włączyć w BIOS-ie i w sterowniku.
+t3: Czy monitor jest w dobrym gnieździe?
+t3s: Jeśli kabel idzie do płyty głównej, gra może używać słabszej, zintegrowanej grafiki.
+t4: Czy komputer się nie przegrzewa?
+t4s: Jeśli FPS spada po kwadransie, często winne jest ciepło. Usunięcie kurzu może dać więcej niż każde ustawienie.
+q0: Częste pytania
+q1: O ile wzrośnie mój FPS?
+a1: Nikt nie powie tego z góry. Na zadbanym komputerze różnica jest mała, na źle ustawionym może być duża. Dlatego pomiar jest wbudowany.
+q2: Czy mogę dostać za to bana?
+a2: Program nie rusza pamięci gier, plików programów ani ochrony przed oszustami. Zasady ustalają wydawcy, więc nikt nie może dać gwarancji.
+q3: Co, jeśli coś pójdzie źle?
+a3: Na stronie Cofnij wrócisz do starych wartości pojedynczo lub naraz. Jeśli Windows nie uruchomi się poprawnie, po 15 minutach zadziała automatyczne cofanie, a plik ratunkowy działa bez programu.
+q4: Dlaczego potrzebuje uprawnień administratora?
+a4: Ustawienia systemu można zmieniać tylko w ten sposób. Przeglądać i mierzyć można bez nich.
+q5: Czy obciąża komputer podczas gry?
+a5: Prawie wcale. W zasobniku nie monitoruje komputera i działa w trybie oszczędnym.
+q6: Na jakich systemach działa?
+a6: Windows 10 i 11, Arch Linux i pokrewne oraz Debian 13 lub nowszy.
+ft: KhetaFPS jest niezależnym programem. Nie jest powiązany z Microsoftem, NVIDIĄ ani żadnym wydawcą gier.
+ln: Język
+hm: Strona główna
+up: Obowiązuje od: {d}
+at: Warunki korzystania
+b1: Czego dotyczą
+b1s: Warunki dotyczą programu KhetaFPS i tej strony. Pobierając program lub korzystając z niego, akceptujesz je. Jeśli się nie zgadzasz, nie używaj programu.
+b2: Korzystanie
+b2s: Program jest darmowy. Możesz go używać na wszystkich własnych komputerach i przekazywać bez zmian i bezpłatnie. Nie możesz go sprzedawać ani rozpowszechniać zmienionej wersji pod nazwą KhetaFPS. Na cudzym komputerze używaj go tylko za zgodą właściciela.
+b3: Co robi program
+b3s: Zmienia ustawienia systemu, które wybierzesz. Tryb gry może włączyć się sam, gdy działa gra z Twojej listy; możesz to wyłączyć.
+b4: Zapis i cofanie
+b4s: Program zapisuje starą wartość przed każdą zmianą. Nie zastępuje to kopii zapasowej plików, o którą musisz zadbać samodzielnie. Usuniętych plików tymczasowych i aplikacji nie da się przywrócić na stronie Cofnij.
+b5: Brak obiecanego wyniku
+b5s: Wynik zależy od komputera, gry i sterowników. Nie gwarantujemy większego FPS ani mniejszego opóźnienia.
+b6: Ryzyko
+b6s: Ustawienia oznaczone ostrzeżeniem, zmiany w BIOS-ie i limitu mocy mogą powodować niestabilność i wpłynąć na gwarancję. Decyzja należy do Ciebie.
+b7: Gry i ochrona przed oszustami
+b7s: Program nie zmienia plików programów gier, ich pamięci ani ochrony przed oszustami. Plik ustawień gry zmienia tylko wtedy, gdy to wybierzesz. Za przestrzeganie zasad gier odpowiadasz Ty, a za decyzje wydawców nie odpowiadamy.
+b8: Produkty innych firm
+b8s: Windows, NVIDIA, PresentMon i pozostałe nazwy należą do ich właścicieli. Obowiązują dla nich ich własne warunki.
+b9: Odpowiedzialność
+b9s: Program jest udostępniany w obecnym stanie. W zakresie dozwolonym przez prawo nie odpowiadamy za szkody wynikłe z korzystania, na przykład utratę danych lub czasu. Nie ogranicza to odpowiedzialności tam, gdzie prawo tego zabrania, na przykład przy winie umyślnej lub rażącym niedbalstwie, ani praw konsumenta.
+b10: Zmiany
+b10s: Możemy zmienić program i te warunki albo zakończyć rozpowszechnianie. Zmienione warunki dotyczą wersji pobranych po ich publikacji.
+b11: Prawo właściwe
+b11s: Obowiązuje prawo węgierskie. Jeśli jesteś konsumentem w innym kraju, przysługuje Ci także jego obowiązkowa ochrona. W razie różnic decyduje tekst węgierski.
+vt: Prywatność
+v1: Program
+v1s: Nie zbiera ani nie wysyła danych o Tobie i nie ma kont. Ustawienia, pomiary i dziennik cofania zostają na Twoim komputerze.
+v2: Pomiary sieci
+v2s: Korzysta z internetu tylko wtedy, gdy uruchomisz pomiar sieci. Łączy się wtedy z publicznymi serwerami, na przykład z testem prędkości Cloudflare i serwerami DNS. Widzą one Twój adres IP.
+v3: Ta strona
+v3s: Nie używa plików cookie, śledzenia odwiedzin ani reklam. Przeglądarka zapamiętuje wybrany język. Test komputera działa w przeglądarce, a jego wynik nie opuszcza Twojego komputera.
+v4: Hosting
+v4s: Firma hostująca tę stronę może z przyczyn technicznych zapisywać Twój adres IP i odwiedzane strony. Obowiązuje wtedy jej własna polityka prywatności.
+e0: Średni FPS ukrywa przycięcia
+es: Oba tory rysują tyle samo klatek na sekundę. W górnym kilka się spóźnia i to odczuwasz jako przycięcia. Dlatego KhetaFPS mierzy też 1% low.
+e1: Nierówne klatki
+e2: Równe klatki
+e3: Odtwórz ponownie
+e4: Ilustracja, nie wynik pomiaru

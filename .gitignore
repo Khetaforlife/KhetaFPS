@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+build/
+dist/
+# a weboldal/kesz tartalmabol barmikor ujra elkeszul
+weboldal/feltoltes.zip

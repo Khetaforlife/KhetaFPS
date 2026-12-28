@@ -1,0 +1,117 @@
+ld: Free game tuning program for Windows and Linux. 188 settings, measurements, a BIOS to-do list, and every change can be undone.
+n1: Features
+n3: PC check
+n4: Questions
+dl: Download
+h1: Tune your PC for games, and undo anything
+hs: KhetaFPS changes the settings that take power away from your game. It saves every old value, so you can go back with one click.
+h2: Try the PC check
+tr: Your screen right now: {hz} Hz, {ms} ms per frame
+p1: Everything can be undone
+p1s: One by one or all at once. If you do not confirm after a restart that all is well, it reverts by itself.
+p2: You see what will change
+p2s: Every setting shows the exact value, the risk, and whether its effect is proven.
+p3: It leaves anti-cheat alone
+p3s: It does not modify game programs or their memory. It does not turn off virus protection, the firewall or updates either.
+p4: It collects no data
+p4s: No account, no sign-up. Your settings stay on your PC.
+k0: Take a look inside
+f0: What is in it
+f1: 188 Windows settings in ten areas, with three ready-made profiles. 13 on Linux.
+f2: Moves background programs back while you play, and restores everything afterwards.
+f3: Measures FPS, 1% low, latency and timer accuracy, before and after.
+f4: Finds what holds your PC back, such as slow memory or a refresh rate set too low.
+f5: A to-do list for your motherboard. It never writes to the BIOS, it only shows what is worth changing.
+f6: Ping, packet loss, server regions and the fastest DNS.
+f7: Temporary files, programs that start with Windows and preinstalled apps.
+f8: Every step in a list with its old value. It works even if the program no longer starts.
+s0: Four steps to your first game
+s1: Download it
+s1s: A single file, nothing to install.
+s2: Check your PC
+s2s: See what holds it back and what is worth changing in the BIOS.
+s3: Choose a profile
+s3s: Start with Balanced, and read through the list before you apply it.
+s4: Measure it
+s4s: Measure before and after in the same scene. If it did not help, undo it.
+c0: What your browser can see of your PC
+cs: A five-second measurement. The result stays on your PC, we send it nowhere.
+cb: Start the PC check
+c1: Refresh rate
+c2: Longest frame
+c3: Processor threads
+c4: Memory
+c5: Graphics card
+c6: Display
+cn: The browser does not say
+ca: If your monitor can do more than 60 Hz, change it in the advanced display settings.
+co: The refresh rate is fine. The PC check page in the program looks at the rest.
+cl: There was a stutter during the measurement. Close other tabs and measure again.
+d0: Free
+ds: No subscription, no paid version, no ads.
+dw: Windows may warn that the publisher is unknown, because the program is not digitally signed. You can compare the checksum after downloading.
+d1: Checksum (SHA-256)
+t0: Four things you can check without any program
+t1: Is the memory running at full speed?
+t1s: In many PCs it runs at the default speed. XMP or EXPO in the BIOS switches it to the speed printed on the box.
+t2: Is Resizable BAR on?
+t2s: Many newer graphics cards support it, and some games benefit. It must be allowed in both the BIOS and the driver.
+t3: Is the monitor in the right port?
+t3s: If the cable goes to the motherboard, the game may use the weaker built-in graphics.
+t4: Is the PC overheating?
+t4s: If FPS drops after fifteen minutes, heat is often the cause. Removing dust can do more than any setting.
+q0: Common questions
+q1: How much more FPS will I get?
+a1: Nobody can tell in advance. On a well-kept PC the difference is small, on a badly set up one it can be large. That is why measuring is built in.
+q2: Can I get banned for it?
+a2: The program does not touch game memory, program files or anti-cheat. Publishers write the rules of their games, so nobody can give a guarantee.
+q3: What if something goes wrong?
+a3: You can revert changes one by one or all at once on the Undo page. If Windows does not start properly, automatic undo steps in after 15 minutes, and the rescue file works without the program.
+q4: Why does it need administrator rights?
+a4: System settings can only be changed that way. You can look around and measure without them.
+q5: Does it load the PC while I play?
+a5: Barely. In the tray it does not monitor the PC, and it runs in efficiency mode.
+q6: Which systems does it run on?
+a6: Windows 10 and 11, Arch Linux and its relatives, and Debian 13 or newer.
+ft: KhetaFPS is an independent program. It is not affiliated with Microsoft, NVIDIA or any game publisher.
+ln: Language
+hm: Home
+up: Effective: {d}
+at: Terms of use
+b1: What these terms cover
+b1s: These terms apply to the KhetaFPS program and to this website. By downloading or using the program you accept them. If you do not agree, do not use the program.
+b2: Use
+b2s: The program is free. You may use it on any computer you own and pass it on unchanged and free of charge. You may not sell it or distribute a modified version under the name KhetaFPS. Use it on someone else's computer only with the owner's permission.
+b3: What the program does
+b3s: It changes the system settings that you select. Game mode can start by itself when a game on your list is running; you can turn this off.
+b4: Saving and undoing
+b4s: The program saves the old value before every change. This does not replace a backup of your files, which is up to you. Deleted temporary files and removed apps cannot be restored on the Undo page.
+b5: No promised result
+b5s: The result depends on the PC, the game and the drivers. We do not guarantee more FPS or lower latency.
+b6: Risks
+b6s: Settings marked with a warning, BIOS changes and power limit changes can cause instability and may affect your warranty. These are your decisions.
+b7: Games and anti-cheat
+b7s: The program does not modify game program files, game memory or anti-cheat. It edits a game's own settings file only if you choose this. Following the rules of each game is up to you, and we are not responsible for publishers' decisions.
+b8: Products of others
+b8s: Windows, NVIDIA, PresentMon and the other names mentioned belong to their owners. Their own terms apply to them.
+b9: Liability
+b9s: The program is provided as is. To the extent the law allows, we are not liable for damage arising from its use, such as data loss or lost time. This does not limit liability where the law forbids it, such as for intent or gross negligence, and does not affect your consumer rights.
+b10: Changes
+b10s: We may change the program and these terms, or stop distributing it. Changed terms apply to versions downloaded after they are published.
+b11: Governing law
+b11s: Hungarian law applies. If you are a consumer living in another country, you also keep the mandatory protection of that country. If versions differ, the Hungarian text counts.
+vt: Privacy
+v1: The program
+v1s: It does not collect or send data about you and has no accounts. Your settings, measurements and undo log stay on your PC.
+v2: Network measurements
+v2s: It uses the internet only when you start a network measurement. It then connects to public servers, such as Cloudflare's speed test and DNS servers. These see your IP address.
+v3: This website
+v3s: It uses no cookies, visitor tracking or ads. Your browser remembers the language you choose. The PC check runs in your browser and its result does not leave your PC.
+v4: Hosting
+v4s: The company hosting this site may log your IP address and the pages you request for technical reasons. Its own privacy policy applies to that.
+e0: Average FPS hides the stutter
+es: Both lanes draw the same number of frames per second. In the upper one a few arrive late, and you feel that as stutter. That is why KhetaFPS also measures the 1% low.
+e1: Uneven frames
+e2: Even frames
+e3: Play again
+e4: An illustration, not a measured result

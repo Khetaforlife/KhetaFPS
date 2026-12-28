@@ -1,0 +1,117 @@
+ld: Programa gratuito para ajustar Windows e Linux para jogos. 188 ajustes, medições, lista de BIOS, e toda mudança pode ser desfeita.
+n1: Recursos
+n3: Teste do PC
+n4: Perguntas
+dl: Baixar
+h1: Ajuste seu PC para jogos e desfaça o que quiser
+hs: O KhetaFPS muda o que tira desempenho do seu jogo. Ele salva cada valor antigo, então você volta atrás com um clique.
+h2: Experimentar o teste do PC
+tr: Sua tela agora: {hz} Hz, {ms} ms por quadro
+p1: Tudo pode ser desfeito
+p1s: Um por um ou tudo de uma vez. Se depois de reiniciar você não confirmar que está tudo bem, ele volta sozinho.
+p2: Você vê antes o que vai mudar
+p2s: Cada ajuste mostra o valor exato, o risco e se o efeito é comprovado.
+p3: Não mexe no anti-cheat
+p3s: Não altera os programas dos jogos nem a memória deles. Também não desliga antivírus, firewall ou atualizações.
+p4: Não coleta dados
+p4s: Sem conta e sem cadastro. Seus ajustes ficam no seu PC.
+k0: Veja por dentro
+f0: O que ele traz
+f1: 188 ajustes do Windows em dez áreas, com três perfis prontos. 13 no Linux.
+f2: Deixa os programas de fundo em segundo plano durante o jogo e restaura tudo no fim.
+f3: Mede FPS, 1% low, latência e temporizador, antes e depois.
+f4: Encontra o que segura seu PC, como memória lenta ou taxa de atualização baixa demais.
+f5: Uma lista de tarefas para sua placa-mãe. Nunca grava na BIOS, só mostra o que vale mudar.
+f6: Ping, perda de pacotes, regiões de servidores e o DNS mais rápido.
+f7: Arquivos temporários, programas que iniciam com o sistema e apps pré-instalados.
+f8: Cada passo em uma lista com o valor antigo. Funciona mesmo que o programa não abra mais.
+s0: Quatro passos até o primeiro jogo
+s1: Baixe
+s1s: Um único arquivo, sem instalação.
+s2: Verifique o PC
+s2s: Você vê o que o segura e o que vale mudar na BIOS.
+s3: Escolha um perfil
+s3s: Comece pelo Equilibrado e leia a lista antes de aplicar.
+s4: Meça
+s4s: Meça antes e depois na mesma cena. Se não ajudou, desfaça.
+c0: O que o navegador vê do seu PC
+cs: Uma medição de cinco segundos. O resultado fica no seu PC, não enviamos para lugar nenhum.
+cb: Iniciar o teste
+c1: Taxa de atualização
+c2: Quadro mais longo
+c3: Threads do processador
+c4: Memória
+c5: Placa de vídeo
+c6: Tela
+cn: O navegador não informa
+ca: Se o monitor passa de 60 Hz, mude nas configurações avançadas de vídeo.
+co: A taxa de atualização está boa. O resto é visto na página de verificação do programa.
+cl: Houve um engasgo durante a medição. Feche outras abas e meça de novo.
+d0: Grátis
+ds: Sem assinatura, sem versão paga, sem anúncios.
+dw: O Windows pode avisar que o fornecedor é desconhecido, porque o programa não tem assinatura digital. Depois de baixar, você pode comparar a soma de verificação.
+d1: Soma de verificação (SHA-256)
+t0: Quatro coisas para conferir sem nenhum programa
+t1: A memória está na velocidade máxima?
+t1s: Em muitos PCs ela fica no valor padrão. XMP ou EXPO na BIOS coloca na velocidade impressa na caixa.
+t2: O Resizable BAR está ligado?
+t2s: Muitas placas novas têm suporte e alguns jogos ganham com isso. É preciso ativar na BIOS e no driver.
+t3: O monitor está na porta certa?
+t3s: Se o cabo vai na placa-mãe, o jogo pode usar o vídeo integrado, mais fraco.
+t4: O PC está esquentando demais?
+t4s: Se o FPS cai depois de uns quinze minutos, muitas vezes a causa é o calor. Tirar a poeira pode ajudar mais que qualquer ajuste.
+q0: Perguntas frequentes
+q1: Quanto FPS a mais vou ter?
+a1: Ninguém sabe dizer antes. Em um PC bem cuidado a diferença é pequena, em um mal configurado pode ser grande. Por isso a medição já vem incluída.
+q2: Posso ser banido por usar?
+a2: O programa não mexe na memória dos jogos, nos arquivos de programa nem no anti-cheat. As regras são das editoras, então ninguém pode dar garantia.
+q3: E se algo der errado?
+a3: Na página Desfazer você reverte um por um ou tudo de uma vez. Se o Windows não iniciar direito, a reversão automática age após 15 minutos, e o arquivo de resgate funciona sem o programa.
+q4: Por que ele pede direitos de administrador?
+a4: Só assim é possível mudar ajustes do sistema. Para olhar e medir não é preciso.
+q5: Ele pesa no PC durante o jogo?
+a5: Quase nada. Na bandeja ele não monitora o PC e roda em modo de eficiência.
+q6: Em quais sistemas funciona?
+a6: Windows 10 e 11, Arch Linux e derivados, e Debian 13 ou mais novo.
+ft: O KhetaFPS é um programa independente. Não tem ligação com Microsoft, NVIDIA ou editoras de jogos.
+ln: Idioma
+hm: Início
+up: Em vigor desde: {d}
+at: Termos de uso
+b1: O que estes termos cobrem
+b1s: Estes termos valem para o programa KhetaFPS e para este site. Ao baixar ou usar o programa, você os aceita. Se não concordar, não use o programa.
+b2: Uso
+b2s: O programa é gratuito. Você pode usá-lo em todos os seus computadores e repassá-lo sem alterações e de graça. Não pode vendê-lo nem distribuir uma versão modificada com o nome KhetaFPS. No computador de outra pessoa, use só com a permissão do dono.
+b3: O que o programa faz
+b3s: Ele muda os ajustes do sistema que você escolhe. O modo jogo pode iniciar sozinho quando um jogo da sua lista está aberto; você pode desligar isso.
+b4: Salvar e desfazer
+b4s: O programa salva o valor antigo antes de cada mudança. Isso não substitui um backup dos seus arquivos, que fica por sua conta. Arquivos temporários apagados e apps removidos não podem ser recuperados na página Desfazer.
+b5: Sem resultado prometido
+b5s: O resultado depende do PC, do jogo e dos drivers. Não garantimos mais FPS nem menos latência.
+b6: Riscos
+b6s: Ajustes marcados com aviso, mudanças na BIOS e no limite de energia podem causar instabilidade e afetar a garantia. A decisão é sua.
+b7: Jogos e anti-cheat
+b7s: O programa não altera os arquivos de programa dos jogos, a memória deles nem o anti-cheat. Só muda o arquivo de configuração de um jogo se você escolher. Seguir as regras dos jogos cabe a você, e não respondemos pelas decisões das editoras.
+b8: Produtos de terceiros
+b8s: Windows, NVIDIA, PresentMon e os outros nomes citados pertencem aos seus donos. Valem para eles os próprios termos.
+b9: Responsabilidade
+b9s: O programa é oferecido como está. Na medida permitida por lei, não respondemos por danos do uso, como perda de dados ou de tempo. Isso não limita a responsabilidade onde a lei proíbe, como em caso de dolo ou culpa grave, nem afeta seus direitos de consumidor.
+b10: Mudanças
+b10s: Podemos mudar o programa e estes termos, ou encerrar a distribuição. Os termos alterados valem para versões baixadas depois da publicação.
+b11: Lei aplicável
+b11s: Vale a lei húngara. Se você é consumidor e mora em outro país, mantém também a proteção obrigatória dele. Se houver diferença, vale o texto húngaro.
+vt: Privacidade
+v1: O programa
+v1s: Não coleta nem envia dados sobre você e não tem contas. Seus ajustes, medições e o registro para desfazer ficam no seu PC.
+v2: Medições de rede
+v2s: Só usa a internet quando você inicia uma medição de rede. Aí ele se conecta a servidores públicos, como o teste de velocidade da Cloudflare e servidores DNS. Eles veem seu endereço IP.
+v3: Este site
+v3s: Não usa cookies, medição de visitas nem anúncios. O navegador lembra o idioma escolhido. O teste do PC roda no navegador e o resultado não sai do seu PC.
+v4: Hospedagem
+v4s: A empresa que hospeda este site pode registrar, por motivos técnicos, seu endereço IP e as páginas pedidas. Para isso vale a política de privacidade dela.
+e0: O FPS médio esconde os engasgos
+es: As duas faixas desenham a mesma quantidade de quadros por segundo. Na de cima alguns atrasam, e você sente isso como engasgo. Por isso o KhetaFPS mede também o 1% low.
+e1: Quadros irregulares
+e2: Quadros regulares
+e3: Reproduzir de novo
+e4: Uma ilustração, não um resultado medido

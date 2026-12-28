@@ -1,0 +1,117 @@
+ld: Bezplatný program, který ladí Windows a Linux pro hry. 188 nastavení, měření, seznam úkolů pro BIOS a každou změnu lze vrátit.
+n1: Funkce
+n3: Test počítače
+n4: Otázky
+dl: Stáhnout
+h1: Vylaď počítač pro hry a cokoli vrať zpět
+hs: KhetaFPS mění to, co bere výkon tvé hře. Každou starou hodnotu uloží, takže se vrátíš jedním kliknutím.
+h2: Vyzkoušet test počítače
+tr: Tvoje obrazovka teď: {hz} Hz, {ms} ms na snímek
+p1: Všechno lze vrátit
+p1s: Po jednom i najednou. Když po restartu nepotvrdíš, že je vše v pořádku, vrátí se to samo.
+p2: Předem vidíš, co se změní
+p2s: U každého nastavení je přesná hodnota, riziko a zda je účinek prokázaný.
+p3: Nesahá na anticheat
+p3s: Nemění programy her ani jejich paměť. Nevypíná ani antivirus, firewall a aktualizace.
+p4: Nesbírá data
+p4s: Žádný účet, žádná registrace. Tvoje nastavení zůstává v tvém počítači.
+k0: Podívej se dovnitř
+f0: Co v něm je
+f1: 188 nastavení Windows v deseti oblastech a tři hotové profily. Na Linuxu 13.
+f2: Při hraní upozadí programy na pozadí a na konci vše obnoví.
+f3: Měří FPS, 1% low, latenci a časovač, před a po.
+f4: Najde, co počítač brzdí, třeba pomalou paměť nebo příliš nízkou obnovovací frekvenci.
+f5: Seznam úkolů pro tvou základní desku. Do BIOSu nikdy nezapisuje, jen ukáže, co se vyplatí změnit.
+f6: Ping, ztráta paketů, regiony serverů a nejrychlejší DNS.
+f7: Dočasné soubory, programy po spuštění a předinstalované aplikace.
+f8: Každý krok v seznamu se starou hodnotou. Funguje, i když se program už nespustí.
+s0: Čtyři kroky k první hře
+s1: Stáhni ho
+s1s: Jediný soubor, nic se neinstaluje.
+s2: Zkontroluj počítač
+s2s: Uvidíš, co ho brzdí a co se vyplatí změnit v BIOSu.
+s3: Vyber profil
+s3s: Začni Vyváženým a projdi si seznam, než ho použiješ.
+s4: Změř to
+s4s: Měř před a po ve stejné scéně. Když to nepomohlo, vrať to.
+c0: Co prohlížeč vidí z tvého počítače
+cs: Pětisekundové měření. Výsledek zůstává v tvém počítači, nikam ho neposíláme.
+cb: Spustit test
+c1: Obnovovací frekvence
+c2: Nejdelší snímek
+c3: Vlákna procesoru
+c4: Paměť
+c5: Grafická karta
+c6: Obrazovka
+cn: Prohlížeč to neprozradí
+ca: Pokud monitor umí víc než 60 Hz, změň to v upřesňujícím nastavení obrazovky.
+co: Obnovovací frekvence je v pořádku. Zbytek prověří stránka kontroly počítače v programu.
+cl: Během měření došlo k záseku. Zavři ostatní karty a změř to znovu.
+d0: Zdarma
+ds: Bez předplatného, bez placené verze, bez reklam.
+dw: Windows může varovat před neznámým vydavatelem, protože program není digitálně podepsaný. Po stažení můžeš porovnat kontrolní součet.
+d1: Kontrolní součet (SHA-256)
+t0: Čtyři věci, které zkontroluješ i bez programu
+t1: Běží paměť plnou rychlostí?
+t1s: V mnoha počítačích jede na výchozí hodnotě. XMP nebo EXPO v BIOSu ji přepne na rychlost uvedenou na krabici.
+t2: Je zapnutý Resizable BAR?
+t2s: Umí ho mnoho novějších karet a některým hrám pomůže. Musí být povolený v BIOSu i v ovladači.
+t3: Je monitor ve správném konektoru?
+t3s: Když kabel vede do základní desky, hra může používat slabší integrovanou grafiku.
+t4: Nepřehřívá se počítač?
+t4s: Když FPS po čtvrthodině klesne, často za to může teplo. Vyčištění prachu může pomoct víc než jakékoli nastavení.
+q0: Časté otázky
+q1: O kolik víc FPS budu mít?
+a1: To předem nikdo neřekne. Na udržovaném počítači je rozdíl malý, na špatně nastaveném může být velký. Proto je měření součástí.
+q2: Můžu za to dostat ban?
+a2: Program nesahá na paměť her, jejich programové soubory ani anticheat. Pravidla píšou vydavatelé, takže záruku nemůže dát nikdo.
+q3: Co když se něco pokazí?
+a3: Na stránce pro vrácení změn se vrátíš po jednom i najednou. Když se Windows nespustí správně, po 15 minutách zasáhne automatické vrácení a záchranný soubor funguje i bez programu.
+q4: Proč chce práva správce?
+a4: Systémová nastavení jde měnit jen tak. Prohlížet a měřit můžeš i bez nich.
+q5: Zatěžuje počítač při hraní?
+a5: Skoro vůbec. V oznamovací oblasti počítač nesleduje a běží v úsporném režimu.
+q6: Na jakých systémech běží?
+a6: Windows 10 a 11, Arch Linux a příbuzné systémy a Debian 13 nebo novější.
+ft: KhetaFPS je nezávislý program. Nemá spojení s Microsoftem, NVIDIÍ ani žádným vydavatelem her.
+ln: Jazyk
+hm: Úvod
+up: Platí od: {d}
+at: Podmínky použití
+b1: Čeho se týkají
+b1s: Tyto podmínky platí pro program KhetaFPS a tento web. Stažením nebo používáním programu je přijímáš. Pokud nesouhlasíš, program nepoužívej.
+b2: Používání
+b2s: Program je zdarma. Můžeš ho používat na všech vlastních počítačích a předávat beze změny a zdarma. Nesmíš ho prodávat ani šířit upravenou verzi pod jménem KhetaFPS. Na cizím počítači ho používej jen se souhlasem majitele.
+b3: Co program dělá
+b3s: Mění systémová nastavení, která vybereš. Herní režim se může spustit sám, když běží hra z tvého seznamu; můžeš to vypnout.
+b4: Ukládání a vracení
+b4s: Program před každou změnou uloží starou hodnotu. To nenahrazuje zálohu tvých souborů, o tu se musíš postarat ty. Smazané dočasné soubory a odebrané aplikace nejde na stránce pro vrácení změn obnovit.
+b5: Žádný slíbený výsledek
+b5s: Výsledek závisí na počítači, hře a ovladačích. Nezaručujeme vyšší FPS ani nižší latenci.
+b6: Rizika
+b6s: Nastavení s varováním, změny v BIOSu a limitu výkonu mohou způsobit nestabilitu a ovlivnit záruku. Rozhoduješ o nich ty.
+b7: Hry a anticheat
+b7s: Program nemění programové soubory her, jejich paměť ani anticheat. Soubor s nastavením hry upraví jen tehdy, když to zvolíš. Za dodržování pravidel her odpovídáš ty a za rozhodnutí vydavatelů neručíme.
+b8: Produkty jiných
+b8s: Windows, NVIDIA, PresentMon a ostatní uvedené názvy patří svým vlastníkům. Platí pro ně jejich vlastní podmínky.
+b9: Odpovědnost
+b9s: Program je poskytován tak, jak je. V rozsahu povoleném zákonem neodpovídáme za škody z používání, například ztrátu dat nebo času. To neomezuje odpovědnost tam, kde to zákon zakazuje, například při úmyslu nebo hrubé nedbalosti, a nedotýká se tvých spotřebitelských práv.
+b10: Změny
+b10s: Program i podmínky můžeme změnit nebo šíření ukončit. Změněné podmínky platí pro verze stažené po jejich zveřejnění.
+b11: Rozhodné právo
+b11s: Platí maďarské právo. Pokud jsi spotřebitel v jiné zemi, náleží ti i její povinná ochrana. Při rozdílech platí maďarský text.
+vt: Ochrana soukromí
+v1: Program
+v1s: Nesbírá ani neposílá data o tobě a nemá účty. Nastavení, měření a záznam pro vrácení zůstávají v tvém počítači.
+v2: Měření sítě
+v2s: Internet používá jen tehdy, když spustíš měření sítě. Připojí se pak k veřejným serverům, například k testu rychlosti Cloudflare a serverům DNS. Ty vidí tvou IP adresu.
+v3: Tento web
+v3s: Nepoužívá cookies, měření návštěvnosti ani reklamy. Zvolený jazyk si pamatuje prohlížeč. Test počítače běží v prohlížeči a výsledek neopustí tvůj počítač.
+v4: Hosting
+v4s: Firma, která web hostuje, může z technických důvodů zaznamenat tvou IP adresu a vyžádané stránky. Platí pro to její vlastní zásady ochrany soukromí.
+e0: Průměrné FPS zamlčí záseky
+es: Obě dráhy kreslí stejně snímků za sekundu. V horní se některé opozdí a ty to cítíš jako záseky. Proto KhetaFPS měří i 1% low.
+e1: Nerovnoměrné snímky
+e2: Rovnoměrné snímky
+e3: Přehrát znovu
+e4: Názorná animace, ne výsledek měření

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KhetaFPS: 为游戏调校电脑，随时都能撤销</title>
+<meta name="description" content="免费的 Windows 和 Linux 游戏优化程序。188 项设置、测试、BIOS 待办清单，所有更改都能撤销。">
+<meta property="og:title" content="KhetaFPS: 为游戏调校电脑，随时都能撤销"><meta property="og:description" content="免费的 Windows 和 Linux 游戏优化程序。188 项设置、测试、BIOS 待办清单，所有更改都能撤销。">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="../jel.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../stil.css"><link rel="alternate" hreflang="hu" href="https://khetafps.pages.dev/hu/"><link rel="alternate" hreflang="en" href="https://khetafps.pages.dev/en/"><link rel="alternate" hreflang="de" href="https://khetafps.pages.dev/de/"><link rel="alternate" hreflang="es" href="https://khetafps.pages.dev/es/"><link rel="alternate" hreflang="fr" href="https://khetafps.pages.dev/fr/"><link rel="alternate" hreflang="pl" href="https://khetafps.pages.dev/pl/"><link rel="alternate" hreflang="it" href="https://khetafps.pages.dev/it/"><link rel="alternate" hreflang="pt-BR" href="https://khetafps.pages.dev/pt/"><link rel="alternate" hreflang="ro" href="https://khetafps.pages.dev/ro/"><link rel="alternate" hreflang="cs" href="https://khetafps.pages.dev/cs/"><link rel="alternate" hreflang="tr" href="https://khetafps.pages.dev/tr/"><link rel="alternate" hreflang="ru" href="https://khetafps.pages.dev/ru/"><link rel="alternate" hreflang="sk" href="https://khetafps.pages.dev/sk/"><link rel="alternate" hreflang="uk" href="https://khetafps.pages.dev/uk/"><link rel="alternate" hreflang="zh-Hans" href="https://khetafps.pages.dev/zh/"><link rel="canonical" href="https://khetafps.pages.dev/zh/"><meta property="og:image" content="https://khetafps.pages.dev/kepek/zh-attekintes.webp">
+<script src="../kod.js" defer></script>
+</head>
+<body>
+<header class="fej"><div class="szel">
+<a class="jel" href="./"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#a688ff" stroke-width="3" aria-hidden="true"><path d="M4 5l7 7-7 7M12 5l7 7-7 7"/></svg><span>KhetaFPS</span></a>
+<nav class="linkek" aria-label="功能"><a href="#funkciok">功能</a><a href="#geptest">电脑测试</a><a href="#kerdesek">问答</a></nav>
+<select id="nyelv" aria-label="语言"><option value="../hu/" lang="hu">Magyar</option><option value="../en/" lang="en">English</option><option value="../de/" lang="de">Deutsch</option><option value="../es/" lang="es">Español</option><option value="../fr/" lang="fr">Français</option><option value="../pl/" lang="pl">Polski</option><option value="../it/" lang="it">Italiano</option><option value="../pt/" lang="pt-BR">Português (Brasil)</option><option value="../ro/" lang="ro">Română</option><option value="../cs/" lang="cs">Čeština</option><option value="../tr/" lang="tr">Türkçe</option><option value="../ru/" lang="ru">Русский</option><option value="../sk/" lang="sk">Slovenčina</option><option value="../uk/" lang="uk">Українська</option><option value="../zh/" lang="zh-Hans" selected>简体中文</option></select>
+<a class="gomb kicsi" href="#letoltes">下载</a>
+</div></header>
+<main id="tartalom">
+<section class="nyito"><div class="szinpad"><canvas id="mezo" aria-hidden="true"></canvas><div class="szel">
+<h1>为游戏调校电脑，随时都能撤销</h1>
+<p class="bevezeto">KhetaFPS 调整那些占用游戏性能的设置。每个旧值都会保存，点一下就能恢复。</p>
+<p class="gombok"><a class="gomb" href="#letoltes">下载</a><a class="gomb masod" href="#geptest">试试电脑测试</a></p>
+<p id="kijelzom" data-minta="你的屏幕现在：{hz} Hz，每帧 {ms} 毫秒"></p>
+</div></div>
+<div class="szel"><div class="kep"><img src="../kepek/zh-attekintes.webp" width="1652" height="1064" alt="KhetaFPS"></div></div></section>
+<section class="szel"><div class="vissza"><div><h2>一切都能撤销</h2><p>可以逐项撤销，也可以全部撤销。重启后如果你没有确认一切正常，它会自动恢复。</p>
+<button class="gomb" type="button" id="valto" data-be="应用" data-vissza="撤销">应用</button></div>
+<ul id="proba"><li><div><h3>关闭鼠标加速</h3><code>MouseSpeed</code></div><span class="ertek"><span>1</span><span aria-hidden="true">0</span></span></li><li><div><h3>关闭后台录制</h3><code>GameDVR_Enabled</code></div><span class="ertek"><span>1</span><span aria-hidden="true">0</span></span></li><li><div><h3>减少后台预留</h3><code>SystemResponsiveness</code></div><span class="ertek"><span>20</span><span aria-hidden="true">10</span></span></li><li><div><h3>关闭透明效果</h3><code>EnableTransparency</code></div><span class="ertek"><span>1</span><span aria-hidden="true">0</span></span></li></ul></div><ul class="elvek harom"><li><h3>事先看到会改什么</h3><p>每项设置都写明具体数值、风险，以及效果是否得到证实。</p></li><li><h3>不碰反作弊</h3><p>不修改游戏程序和游戏内存，也不会关闭杀毒、防火墙和系统更新。</p></li><li><h3>不收集数据</h3><p>没有账号，无需注册。你的设置只留在自己的电脑上。</p></li></ul></section>
+<section class="sav" id="utem"><div class="szel"><div class="savfej"><h2>平均 FPS 掩盖了卡顿</h2><p>两条轨道每秒绘制的帧数相同。上面那条有几帧来迟了，你感受到的就是卡顿。因此 KhetaFPS 也会测量 1% low。</p></div>
+<h3>不均匀的帧</h3><canvas data-sav="egyenetlen" aria-hidden="true"></canvas>
+<h3>均匀的帧</h3><canvas data-sav="egyenletes" aria-hidden="true"></canvas>
+<div class="savlab"><button class="gomb vilagos" type="button" id="ujra">再播放一次</button><p>仅为示意动画，并非测量结果</p></div></div></section>
+<section class="szel ketto" id="funkciok"><h2>包含哪些功能</h2><dl class="funkciok"><div><dt>设置</dt><dd>十个类别共 188 项 Windows 设置，附三套现成方案。Linux 上有 13 项。</dd></div><div><dt>游戏模式</dt><dd>游戏时让后台程序靠后运行，结束后全部恢复。</dd></div><div><dt>测试</dt><dd>测量 FPS、1% low、延迟和计时器，可对比前后。</dd></div><div><dt>电脑检查</dt><dd>找出拖慢电脑的原因，例如内存频率偏低或刷新率设得太低。</dd></div><div><dt>BIOS</dt><dd>针对你的主板的待办清单。从不写入 BIOS，只告诉你哪些值得改。</dd></div><div><dt>网络</dt><dd>延迟、丢包、服务器区域和最快的 DNS。</dd></div><div><dt>清理</dt><dd>临时文件、开机启动程序和预装应用。</dd></div><div><dt>撤销</dt><dd>每一步都列出旧值。即使程序无法启动也能恢复。</dd></div></dl></section>
+<section class="szel ketto" id="letoltes"><div><h2>免费</h2><p>没有订阅，没有付费版，没有广告。</p><p class="halk">KhetaFPS 1.3.0</p></div>
+<div><ul class="fajlok"><li><div><h3>Windows 10, 11</h3><p>KhetaFPS.exe, 24.0 MB</p></div><a class="gomb" href="../letoltes/KhetaFPS.exe" download aria-label="下载, Windows 10, 11">下载</a></li><li><div><h3>Debian 13+</h3><p>khetafps_1.3.0_all.deb, 0.3 MB</p></div><a class="gomb masod" href="../letoltes/khetafps_1.3.0_all.deb" download aria-label="下载, Debian 13+">下载</a></li><li><div><h3>Arch Linux</h3><p>khetafps-1.3.0-arch.zip, 0.3 MB</p></div><a class="gomb masod" href="../letoltes/khetafps-1.3.0-arch.zip" download aria-label="下载, Arch Linux">下载</a></li></ul><p class="halk">程序没有数字签名，Windows 可能会提示发布者未知。下载后可以核对校验和。</p>
+<details class="osszeg"><summary>校验和（SHA-256）</summary><dl><dt>KhetaFPS.exe</dt><dd>192a71ad21149e909d7bd4ff5cc6252206c3694aab10aff3b8e1e267865d990d</dd><dt>khetafps_1.3.0_all.deb</dt><dd>476037a5aec83fd35d321c563734c7f1ec709c09097963a95d05a94ad9933f94</dd><dt>khetafps-1.3.0-arch.zip</dt><dd>3966ea660f057805bd4e6673bc775a57abcb38b02e75fc4fd94f3b190e87bb24</dd></dl></details></div></section>
+<section class="szel" id="kepek"><div class="kepfej"><h2>看看里面</h2><p>针对你的主板的待办清单。从不写入 BIOS，只告诉你哪些值得改。</p></div><div class="kep"><img src="../kepek/zh-bios.webp" width="1652" height="1064" alt="KhetaFPS, BIOS" loading=lazy></div></section>
+<section class="szel"><h2>四步开始第一局</h2><ol class="lepesek"><li><h3>下载</h3><p>只有一个文件，无需安装。</p></li><li><h3>检查电脑</h3><p>看看是什么拖慢了它，以及 BIOS 里哪些值得改。</p></li><li><h3>选择方案</h3><p>先用“均衡”，应用前把清单看一遍。</p></li><li><h3>测量</h3><p>在同一场景中测量前后差别。没有效果就撤销。</p></li></ol></section>
+<section class="szel ketto" id="geptest"><div><h2>浏览器能看到你电脑的哪些信息</h2><p>测量五秒。结果只留在你的电脑上，不会发送到任何地方。</p><button class="gomb" type="button" id="teszt">开始测试</button></div>
+<div><canvas id="grafikon" aria-hidden="true"></canvas><dl class="meres" data-nincs="浏览器没有提供"><div><dt>刷新率</dt><dd data-ertek="hz">–</dd></div><div><dt>最长一帧</dt><dd data-ertek="kocka">–</dd></div><div><dt>处理器线程</dt><dd data-ertek="szal">–</dd></div><div><dt>内存</dt><dd data-ertek="mem">–</dd></div><div><dt>显卡</dt><dd data-ertek="gpu">–</dd></div><div><dt>屏幕</dt><dd data-ertek="kijelzo">–</dd></div></dl>
+<p id="itelet" role="status" data-lassu="如果显示器支持高于 60 Hz，请在高级显示设置中更改。" data-jo="刷新率正常。其余项目由程序里的电脑检查页面负责。" data-akadt="测量期间出现卡顿。请关闭其他标签页后重新测量。"></p></div></section>
+<section class="szel ketto" id="kerdesek"><h2>常见问题</h2><div class="kerdesek"><details><summary>FPS 能提高多少？</summary><p>没有人能事先知道。维护良好的电脑差别很小，设置不当的电脑差别可能很大。所以程序内置了测量功能。</p></details><details><summary>会因此被封号吗？</summary><p>程序不碰游戏内存、游戏程序文件和反作弊。规则由发行商制定，所以没有人能作出保证。</p></details><details><summary>出了问题怎么办？</summary><p>在撤销页面可以逐项或全部恢复。如果 Windows 无法正常启动，15 分钟后会自动撤销，救援文件不依赖程序也能使用。</p></details><details><summary>为什么需要管理员权限？</summary><p>只有这样才能修改系统设置。浏览和测量不需要。</p></details><details><summary>游戏时会占用电脑资源吗？</summary><p>几乎不会。最小化到托盘后它不监测电脑，并以节能模式运行。</p></details><details><summary>支持哪些系统？</summary><p>Windows 10 和 11、Arch Linux 及其衍生版，以及 Debian 13 或更新版本。</p></details></div></section>
+<section class="szel"><h2>不用任何程序也能检查的四件事</h2><ul class="elvek"><li><h3>内存是否全速运行？</h3><p>很多电脑的内存停留在默认频率。在 BIOS 中开启 XMP 或 EXPO，才会达到包装上标注的速度。</p></li><li><h3>是否开启了 Resizable BAR？</h3><p>许多较新的显卡都支持，部分游戏会因此受益。需要在 BIOS 和驱动中同时开启。</p></li><li><h3>显示器是否插对接口？</h3><p>如果线接在主板上，游戏可能会使用较弱的核显。</p></li><li><h3>电脑是否过热？</h3><p>如果十几分钟后 FPS 下降，原因往往是发热。清理灰尘可能比任何设置都有用。</p></li></ul></section>
+</main>
+<footer class="lab"><div class="szel">
+<p>KhetaFPS 是独立程序，与微软、NVIDIA 或任何游戏发行商均无关联。</p>
+<nav class="lablinkek"><a href="./">首页</a><a href="terms.html">使用条款</a></nav>
+<nav class="nyelvsor" aria-label="语言"><a href="../hu/" lang="hu" hreflang="hu">Magyar</a><a href="../en/" lang="en" hreflang="en">English</a><a href="../de/" lang="de" hreflang="de">Deutsch</a><a href="../es/" lang="es" hreflang="es">Español</a><a href="../fr/" lang="fr" hreflang="fr">Français</a><a href="../pl/" lang="pl" hreflang="pl">Polski</a><a href="../it/" lang="it" hreflang="it">Italiano</a><a href="../pt/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="../ro/" lang="ro" hreflang="ro">Română</a><a href="../cs/" lang="cs" hreflang="cs">Čeština</a><a href="../tr/" lang="tr" hreflang="tr">Türkçe</a><a href="../ru/" lang="ru" hreflang="ru">Русский</a><a href="../sk/" lang="sk" hreflang="sk">Slovenčina</a><a href="../uk/" lang="uk" hreflang="uk">Українська</a><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans" aria-current=true>简体中文</a></nav>
+</div></footer>
+</body>
+</html>

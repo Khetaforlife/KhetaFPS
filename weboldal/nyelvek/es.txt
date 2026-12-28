@@ -1,0 +1,117 @@
+ld: Programa gratuito para ajustar Windows y Linux a los juegos. 188 ajustes, mediciones, lista de tareas de BIOS, y todo cambio se puede deshacer.
+n1: Funciones
+n3: Prueba del PC
+n4: Preguntas
+dl: Descargar
+h1: Ajusta tu PC para jugar y deshaz lo que quieras
+hs: KhetaFPS cambia lo que le quita potencia a tu juego. Guarda cada valor anterior, así que puedes volver atrás con un clic.
+h2: Probar el test del PC
+tr: Tu pantalla ahora: {hz} Hz, {ms} ms por fotograma
+p1: Todo se puede deshacer
+p1s: Uno por uno o todo a la vez. Si tras reiniciar no confirmas que todo va bien, se revierte solo.
+p2: Ves antes lo que cambiará
+p2s: Cada ajuste muestra el valor exacto, el riesgo y si su efecto está demostrado.
+p3: No toca el antitrampas
+p3s: No modifica los programas de los juegos ni su memoria. Tampoco desactiva el antivirus, el cortafuegos ni las actualizaciones.
+p4: No recopila datos
+p4s: Sin cuenta ni registro. Tus ajustes se quedan en tu PC.
+k0: Míralo por dentro
+f0: Qué incluye
+f1: 188 ajustes de Windows en diez áreas, con tres perfiles listos. 13 en Linux.
+f2: Relega los programas en segundo plano mientras juegas y al final lo restaura todo.
+f3: Mide FPS, 1% low, latencia y temporizador, antes y después.
+f4: Encuentra lo que frena tu PC, como memoria lenta o una frecuencia de pantalla demasiado baja.
+f5: Una lista de tareas para tu placa base. Nunca escribe en la BIOS, solo muestra qué conviene cambiar.
+f6: Ping, pérdida de paquetes, regiones de servidores y el DNS más rápido.
+f7: Archivos temporales, programas de inicio automático y apps preinstaladas.
+f8: Cada paso en una lista con su valor anterior. Funciona aunque el programa ya no arranque.
+s0: Cuatro pasos hasta la primera partida
+s1: Descárgalo
+s1s: Un solo archivo, sin instalación.
+s2: Revisa tu PC
+s2s: Verás qué lo frena y qué conviene cambiar en la BIOS.
+s3: Elige un perfil
+s3s: Empieza por Equilibrado y revisa la lista antes de aplicarla.
+s4: Mídelo
+s4s: Mide antes y después en la misma escena. Si no ayudó, deshazlo.
+c0: Lo que tu navegador ve de tu PC
+cs: Una medición de cinco segundos. El resultado se queda en tu PC, no lo enviamos a ningún sitio.
+cb: Iniciar la prueba
+c1: Frecuencia de actualización
+c2: Fotograma más largo
+c3: Hilos del procesador
+c4: Memoria
+c5: Tarjeta gráfica
+c6: Pantalla
+cn: El navegador no lo dice
+ca: Si tu monitor admite más de 60 Hz, cámbialo en la configuración avanzada de pantalla.
+co: La frecuencia está bien. El resto lo revisa la página de comprobación del programa.
+cl: Hubo un tirón durante la medición. Cierra otras pestañas y vuelve a medir.
+d0: Gratis
+ds: Sin suscripción, sin versión de pago, sin anuncios.
+dw: Windows puede avisar de que el editor es desconocido, porque el programa no está firmado digitalmente. Tras descargarlo puedes comparar la suma de verificación.
+d1: Suma de verificación (SHA-256)
+t0: Cuatro cosas que puedes mirar sin ningún programa
+t1: Si la memoria va a toda velocidad
+t1s: En muchos PC funciona al valor de fábrica. XMP o EXPO en la BIOS la pone a la velocidad que indica la caja.
+t2: Si Resizable BAR está activado
+t2s: Muchas tarjetas recientes lo admiten y algunos juegos lo notan. Hay que permitirlo en la BIOS y en el controlador.
+t3: Si el monitor está en el puerto correcto
+t3s: Si el cable va a la placa base, el juego puede usar los gráficos integrados, más débiles.
+t4: Si el PC se calienta demasiado
+t4s: Si los FPS bajan tras un cuarto de hora, a menudo es por el calor. Quitar el polvo puede ayudar más que cualquier ajuste.
+q0: Preguntas frecuentes
+q1: ¿Cuántos FPS más tendré?
+a1: Nadie puede saberlo de antemano. En un PC bien cuidado la diferencia es pequeña, en uno mal configurado puede ser grande. Por eso incluye mediciones.
+q2: ¿Me pueden banear por usarlo?
+a2: El programa no toca la memoria de los juegos, sus archivos de programa ni el antitrampas. Las reglas las ponen las editoras, así que nadie puede dar una garantía.
+q3: ¿Y si algo sale mal?
+a3: En la página Deshacer puedes revertir los cambios uno por uno o todos a la vez. Si Windows no arranca bien, a los 15 minutos actúa la reversión automática, y el archivo de rescate funciona sin el programa.
+q4: ¿Por qué pide permisos de administrador?
+a4: Los ajustes del sistema solo se pueden cambiar así. Mirar y medir se puede sin ellos.
+q5: ¿Carga el PC mientras juego?
+a5: Apenas. En la bandeja no supervisa el PC y funciona en modo de eficiencia.
+q6: ¿En qué sistemas funciona?
+a6: Windows 10 y 11, Arch Linux y derivados, y Debian 13 o posterior.
+ft: KhetaFPS es un programa independiente. No tiene relación con Microsoft, NVIDIA ni ninguna editora de juegos.
+ln: Idioma
+hm: Inicio
+up: En vigor desde: {d}
+at: Condiciones de uso
+b1: Ámbito
+b1s: Estas condiciones se aplican al programa KhetaFPS y a este sitio web. Al descargar o usar el programa las aceptas. Si no estás de acuerdo, no lo uses.
+b2: Uso
+b2s: El programa es gratuito. Puedes usarlo en cualquier ordenador tuyo y compartirlo sin cambios y gratis. No puedes venderlo ni distribuir una versión modificada con el nombre KhetaFPS. En el ordenador de otra persona, úsalo solo con su permiso.
+b3: Qué hace el programa
+b3s: Cambia los ajustes del sistema que tú eliges. El modo de juego puede iniciarse solo cuando se ejecuta un juego de tu lista; puedes desactivarlo.
+b4: Guardar y deshacer
+b4s: El programa guarda el valor anterior antes de cada cambio. Esto no sustituye una copia de seguridad de tus archivos, de la que debes encargarte tú. Los archivos temporales borrados y las apps eliminadas no se pueden recuperar en la página Deshacer.
+b5: Sin resultado prometido
+b5s: El resultado depende del PC, del juego y de los controladores. No garantizamos más FPS ni menos latencia.
+b6: Riesgos
+b6s: Los ajustes marcados con aviso, los cambios en la BIOS y en el límite de potencia pueden causar inestabilidad y afectar a la garantía. La decisión es tuya.
+b7: Juegos y antitrampas
+b7s: El programa no modifica los archivos de programa ni la memoria de los juegos, ni el antitrampas. Solo edita el archivo de configuración de un juego si tú lo eliges. Cumplir las reglas de cada juego es cosa tuya, y no respondemos de las decisiones de las editoras.
+b8: Productos de terceros
+b8s: Windows, NVIDIA, PresentMon y los demás nombres citados pertenecen a sus dueños. Se rigen por sus propias condiciones.
+b9: Responsabilidad
+b9s: El programa se ofrece tal cual. En la medida en que la ley lo permita, no respondemos de los daños derivados de su uso, como pérdida de datos o de tiempo. Esto no limita la responsabilidad cuando la ley lo prohíbe, como en caso de dolo o negligencia grave, ni afecta a tus derechos como consumidor.
+b10: Cambios
+b10s: Podemos cambiar el programa y estas condiciones, o dejar de distribuirlo. Las condiciones modificadas se aplican a las versiones descargadas después de su publicación.
+b11: Ley aplicable
+b11s: Se aplica la ley húngara. Si eres consumidor y vives en otro país, conservas también su protección obligatoria. Si hay diferencias, vale el texto húngaro.
+vt: Privacidad
+v1: El programa
+v1s: No recopila ni envía datos sobre ti y no tiene cuentas. Tus ajustes, mediciones y el registro para deshacer se quedan en tu PC.
+v2: Mediciones de red
+v2s: Solo usa internet cuando inicias una medición de red. Entonces se conecta a servidores públicos, como la prueba de velocidad de Cloudflare y servidores DNS. Estos ven tu dirección IP.
+v3: Este sitio web
+v3s: No usa cookies, ni seguimiento de visitas, ni anuncios. Tu navegador recuerda el idioma elegido. La prueba del PC se ejecuta en tu navegador y el resultado no sale de tu PC.
+v4: Alojamiento
+v4s: El proveedor que aloja esta página puede registrar por motivos técnicos tu dirección IP y las páginas solicitadas. Para ello rige su propia política de privacidad.
+e0: Los FPS medios esconden los tirones
+es: Los dos carriles dibujan los mismos fotogramas por segundo. En el de arriba algunos llegan tarde, y eso lo notas como tirones. Por eso KhetaFPS mide también el 1% low.
+e1: Fotogramas irregulares
+e2: Fotogramas regulares
+e3: Reproducir de nuevo
+e4: Una ilustración, no un resultado medido

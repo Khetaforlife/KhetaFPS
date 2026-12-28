@@ -1,0 +1,117 @@
+ld: Windows ve Linux'u oyunlar için ayarlayan ücretsiz program. 188 ayar, ölçümler, BIOS yapılacaklar listesi ve geri alınabilen değişiklikler.
+n1: Özellikler
+n3: PC testi
+n4: Sorular
+dl: İndir
+h1: Bilgisayarını oyuna göre ayarla, istediğini geri al
+hs: KhetaFPS, oyunundan güç çalan ayarları değiştirir. Her eski değeri kaydeder, tek tıkla geri dönersin.
+h2: PC testini dene
+tr: Ekranın şu anda: {hz} Hz, kare başına {ms} ms
+p1: Her şey geri alınabilir
+p1s: Tek tek ya da hepsi birden. Yeniden başlattıktan sonra her şeyin yolunda olduğunu onaylamazsan kendisi geri alır.
+p2: Neyin değişeceğini önceden görürsün
+p2s: Her ayarda tam değer, risk ve etkisinin kanıtlanıp kanıtlanmadığı yazar.
+p3: Hile korumasına dokunmaz
+p3s: Oyunların programını ve belleğini değiştirmez. Virüs korumasını, güvenlik duvarını ve güncellemeleri de kapatmaz.
+p4: Veri toplamaz
+p4s: Hesap yok, kayıt yok. Ayarların bilgisayarında kalır.
+k0: İçine bir bak
+f0: İçinde neler var
+f1: On alanda 188 Windows ayarı ve üç hazır profil. Linux'ta 13.
+f2: Oyun sırasında arka plan programlarını geri plana alır, sonunda her şeyi eski hâline getirir.
+f3: FPS, %1 low, gecikme ve zamanlayıcıyı önce ve sonra ölçer.
+f4: Bilgisayarını yavaşlatanı bulur, örneğin yavaş çalışan belleği ya da düşük kalan yenileme hızını.
+f5: Anakartın için yapılacaklar listesi. BIOS'a asla yazmaz, yalnızca neyi değiştirmeye değer olduğunu gösterir.
+f6: Ping, paket kaybı, sunucu bölgeleri ve en hızlı DNS.
+f7: Geçici dosyalar, sistemle açılan programlar ve önceden yüklü uygulamalar.
+f8: Her adım eski değeriyle bir listede. Program artık açılmasa bile çalışır.
+s0: İlk oyuna dört adım
+s1: İndir
+s1s: Tek dosya, kurulum yok.
+s2: Bilgisayarı denetle
+s2s: Onu neyin yavaşlattığını ve BIOS'ta neyi değiştirmeye değer olduğunu görürsün.
+s3: Profil seç
+s3s: Dengeli ile başla ve uygulamadan önce listeyi oku.
+s4: Ölç
+s4s: Aynı sahnede önce ve sonra ölç. İşe yaramadıysa geri al.
+c0: Tarayıcın bilgisayarında ne görüyor
+cs: Beş saniyelik ölçüm. Sonuç bilgisayarında kalır, hiçbir yere göndermeyiz.
+cb: Testi başlat
+c1: Yenileme hızı
+c2: En uzun kare
+c3: İşlemci iş parçacıkları
+c4: Bellek
+c5: Ekran kartı
+c6: Ekran
+cn: Tarayıcı söylemiyor
+ca: Monitörün 60 Hz'den fazlasını destekliyorsa gelişmiş ekran ayarlarından değiştir.
+co: Yenileme hızı iyi. Gerisine programdaki bilgisayar denetimi sayfası bakar.
+cl: Ölçüm sırasında takılma oldu. Diğer sekmeleri kapatıp yeniden ölç.
+d0: Ücretsiz
+ds: Abonelik yok, ücretli sürüm yok, reklam yok.
+dw: Program dijital olarak imzalı olmadığı için Windows yayıncının bilinmediği uyarısını verebilir. İndirdikten sonra sağlama toplamını karşılaştırabilirsin.
+d1: Sağlama toplamı (SHA-256)
+t0: Hiçbir program olmadan bakabileceğin dört şey
+t1: Bellek tam hızda mı çalışıyor?
+t1s: Birçok bilgisayarda varsayılan değerde kalır. BIOS'taki XMP ya da EXPO onu kutuda yazan hıza geçirir.
+t2: Resizable BAR açık mı?
+t2s: Yeni ekran kartlarının çoğu destekler, bazı oyunlar bundan yararlanır. Hem BIOS'ta hem sürücüde açılmalıdır.
+t3: Monitör doğru girişe mi bağlı?
+t3s: Kablo anakarta gidiyorsa oyun daha zayıf olan tümleşik grafiği kullanabilir.
+t4: Bilgisayar fazla mı ısınıyor?
+t4s: FPS on beş dakika sonra düşüyorsa neden çoğu zaman ısıdır. Tozu temizlemek her ayardan daha çok işe yarayabilir.
+q0: Sık sorulan sorular
+q1: FPS ne kadar artar?
+a1: Bunu kimse önceden söyleyemez. Bakımlı bir bilgisayarda fark az, kötü ayarlanmış olanda büyük olabilir. Ölçüm bu yüzden içinde.
+q2: Bu yüzden yasaklanabilir miyim?
+a2: Program oyunların belleğine, program dosyalarına ve hile korumasına dokunmaz. Kuralları yayıncılar koyar, bu yüzden kimse garanti veremez.
+q3: Bir şey ters giderse ne olur?
+a3: Geri alma sayfasında tek tek ya da hepsini birden geri alabilirsin. Windows düzgün açılmazsa 15 dakika sonra otomatik geri alma devreye girer, kurtarma dosyası da program olmadan çalışır.
+q4: Neden yönetici izni istiyor?
+a4: Sistem ayarları yalnızca böyle değiştirilebilir. İzin vermeden de bakabilir ve ölçebilirsin.
+q5: Oyun sırasında bilgisayarı yorar mı?
+a5: Neredeyse hiç. Bildirim alanındayken bilgisayarı izlemez ve verimlilik modunda çalışır.
+q6: Hangi sistemlerde çalışır?
+a6: Windows 10 ve 11, Arch Linux ve türevleri ile Debian 13 veya üstü.
+ft: KhetaFPS bağımsız bir programdır. Microsoft, NVIDIA ya da herhangi bir oyun yayıncısıyla bağlantısı yoktur.
+ln: Dil
+hm: Ana sayfa
+up: Yürürlük tarihi: {d}
+at: Kullanım koşulları
+b1: Kapsam
+b1s: Bu koşullar KhetaFPS programı ve bu site için geçerlidir. Programı indirerek ya da kullanarak bunları kabul edersin. Kabul etmiyorsan programı kullanma.
+b2: Kullanım
+b2s: Program ücretsizdir. Kendi bilgisayarlarının hepsinde kullanabilir, değiştirmeden ve ücretsiz olarak paylaşabilirsin. Satamaz ve değiştirilmiş bir sürümünü KhetaFPS adıyla dağıtamazsın. Başkasının bilgisayarında yalnızca sahibinin izniyle kullan.
+b3: Program ne yapar
+b3s: Senin seçtiğin sistem ayarlarını değiştirir. Listendeki bir oyun çalışınca oyun modu kendiliğinden başlayabilir; bunu kapatabilirsin.
+b4: Kaydetme ve geri alma
+b4s: Program her değişiklikten önce eski değeri kaydeder. Bu, dosyalarının yedeğinin yerini tutmaz; yedek almak sana aittir. Silinen geçici dosyalar ve kaldırılan uygulamalar geri alma sayfasından geri getirilemez.
+b5: Söz verilen sonuç yok
+b5s: Sonuç bilgisayara, oyuna ve sürücülere bağlıdır. Daha yüksek FPS ya da daha düşük gecikme garanti etmeyiz.
+b6: Riskler
+b6s: Uyarıyla işaretli ayarlar, BIOS değişiklikleri ve güç sınırı değişikliği kararsızlığa yol açabilir ve garantiyi etkileyebilir. Karar senindir.
+b7: Oyunlar ve hile koruması
+b7s: Program oyunların program dosyalarını, belleğini ve hile korumasını değiştirmez. Bir oyunun ayar dosyasını yalnızca sen seçersen değiştirir. Oyun kurallarına uymak sana aittir, yayıncıların kararlarından sorumlu değiliz.
+b8: Başkalarının ürünleri
+b8s: Windows, NVIDIA, PresentMon ve adı geçen diğer adlar sahiplerine aittir. Onlar için kendi koşulları geçerlidir.
+b9: Sorumluluk
+b9s: Program olduğu gibi sunulur. Yasanın izin verdiği ölçüde, veri veya zaman kaybı gibi kullanımdan doğan zararlardan sorumlu değiliz. Bu, kasıt veya ağır ihmal gibi yasanın yasakladığı durumlarda sorumluluğu sınırlamaz ve tüketici haklarını etkilemez.
+b10: Değişiklikler
+b10s: Programı ve bu koşulları değiştirebilir ya da dağıtımı durdurabiliriz. Değişen koşullar, yayımlandıktan sonra indirilen sürümler için geçerlidir.
+b11: Uygulanacak hukuk
+b11s: Macar hukuku geçerlidir. Başka bir ülkede yaşayan bir tüketiciysen o ülkenin zorunlu korumasından da yararlanırsın. Farklılık olursa Macarca metin esas alınır.
+vt: Gizlilik
+v1: Program
+v1s: Senin hakkında veri toplamaz, göndermez ve hesap içermez. Ayarların, ölçümlerin ve geri alma kaydı bilgisayarında kalır.
+v2: Ağ ölçümleri
+v2s: İnterneti yalnızca ağ ölçümü başlattığında kullanır. O zaman Cloudflare hız testi ve DNS sunucuları gibi herkese açık sunuculara bağlanır. Bunlar IP adresini görür.
+v3: Bu site
+v3s: Çerez, ziyaret ölçümü ve reklam kullanmaz. Seçtiğin dili tarayıcın hatırlar. PC testi tarayıcında çalışır, sonucu bilgisayarından çıkmaz.
+v4: Barındırma
+v4s: Siteyi barındıran şirket teknik nedenlerle IP adresini ve istenen sayfaları kaydedebilir. Bunun için kendi gizlilik politikası geçerlidir.
+e0: Ortalama FPS takılmayı gizler
+es: İki şerit de saniyede aynı sayıda kare çizer. Üsttekinde birkaç kare gecikir ve bunu takılma olarak hissedersin. KhetaFPS bu yüzden %1 low değerini de ölçer.
+e1: Düzensiz kareler
+e2: Düzenli kareler
+e3: Yeniden oynat
+e4: Bir gösterim, ölçüm sonucu değil

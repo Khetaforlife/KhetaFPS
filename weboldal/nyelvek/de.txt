@@ -1,0 +1,117 @@
+ld: Kostenloses Programm, das Windows und Linux für Spiele optimiert. 188 Einstellungen, Messungen, BIOS-Liste, und jede Änderung lässt sich zurücknehmen.
+n1: Funktionen
+n3: PC-Test
+n4: Fragen
+dl: Herunterladen
+h1: Stimme deinen PC auf Spiele ab und nimm alles zurück
+hs: KhetaFPS ändert, was deinem Spiel Leistung wegnimmt. Jeder alte Wert wird gespeichert, ein Klick bringt dich zurück.
+h2: PC-Test ausprobieren
+tr: Dein Bildschirm gerade: {hz} Hz, {ms} ms pro Bild
+p1: Alles lässt sich zurücknehmen
+p1s: Einzeln oder auf einmal. Bestätigst du nach dem Neustart nicht, dass alles läuft, stellt es sich selbst zurück.
+p2: Du siehst vorher, was sich ändert
+p2s: Bei jeder Einstellung stehen der genaue Wert, das Risiko und ob die Wirkung belegt ist.
+p3: Anti-Cheat bleibt unberührt
+p3s: Programme und Speicher der Spiele werden nicht verändert. Auch Virenschutz, Firewall und Updates bleiben an.
+p4: Keine Datensammlung
+p4s: Kein Konto, keine Anmeldung. Deine Einstellungen bleiben auf deinem PC.
+k0: Ein Blick ins Programm
+f0: Was drinsteckt
+f1: 188 Windows-Einstellungen in zehn Bereichen, mit drei fertigen Profilen. 13 unter Linux.
+f2: Stellt Hintergrundprogramme beim Spielen zurück und stellt danach alles wieder her.
+f3: Misst FPS, 1% Low, Latenz und Timer, vorher und nachher.
+f4: Findet, was deinen PC bremst, etwa zu langsamen Speicher oder eine zu niedrige Bildwiederholrate.
+f5: Eine Aufgabenliste für dein Mainboard. Es schreibt nie ins BIOS, sondern zeigt nur, was sich lohnt.
+f6: Ping, Paketverlust, Serverregionen und der schnellste DNS.
+f7: Temporäre Dateien, Autostart-Programme und vorinstallierte Apps.
+f8: Jeder Schritt in einer Liste mit dem alten Wert. Klappt auch, wenn das Programm nicht mehr startet.
+s0: Vier Schritte bis zum ersten Spiel
+s1: Herunterladen
+s1s: Eine einzige Datei, keine Installation.
+s2: PC prüfen
+s2s: Du siehst, was ihn bremst und was sich im BIOS lohnt.
+s3: Profil wählen
+s3s: Beginne mit Ausgewogen und lies die Liste durch, bevor du sie anwendest.
+s4: Messen
+s4s: Miss vorher und nachher in derselben Szene. Hat es nichts gebracht, nimm es zurück.
+c0: Was dein Browser von deinem PC sieht
+cs: Eine Messung von fünf Sekunden. Das Ergebnis bleibt auf deinem PC, wir senden nichts.
+cb: PC-Test starten
+c1: Bildwiederholrate
+c2: Längstes Bild
+c3: Prozessor-Threads
+c4: Arbeitsspeicher
+c5: Grafikkarte
+c6: Bildschirm
+cn: Verrät der Browser nicht
+ca: Wenn dein Monitor mehr als 60 Hz kann, stelle es in den erweiterten Anzeigeeinstellungen um.
+co: Die Bildwiederholrate passt. Den Rest prüft die PC-Prüfung im Programm.
+cl: Während der Messung gab es einen Ruckler. Schließe andere Tabs und miss noch einmal.
+d0: Kostenlos
+ds: Kein Abo, keine Bezahlversion, keine Werbung.
+dw: Windows warnt eventuell vor einem unbekannten Herausgeber, weil das Programm nicht digital signiert ist. Nach dem Download kannst du die Prüfsumme vergleichen.
+d1: Prüfsumme (SHA-256)
+t0: Vier Dinge, die du auch ohne Programm prüfen kannst
+t1: Läuft der Speicher mit voller Geschwindigkeit?
+t1s: In vielen PCs läuft er mit dem Standardwert. XMP oder EXPO im BIOS schaltet auf das Tempo, das auf der Packung steht.
+t2: Ist Resizable BAR an?
+t2s: Viele neuere Grafikkarten können es, manche Spiele profitieren. Es muss im BIOS und im Treiber erlaubt sein.
+t3: Steckt der Monitor im richtigen Anschluss?
+t3s: Geht das Kabel ins Mainboard, nutzt das Spiel womöglich die schwächere integrierte Grafik.
+t4: Wird der PC zu heiß?
+t4s: Sinken die FPS nach einer Viertelstunde, ist oft Hitze die Ursache. Staub entfernen kann mehr bringen als jede Einstellung.
+q0: Häufige Fragen
+q1: Wie viel mehr FPS bekomme ich?
+a1: Das kann vorher niemand sagen. Auf einem gepflegten PC ist der Unterschied klein, auf einem schlecht eingestellten kann er groß sein. Deshalb ist die Messung eingebaut.
+q2: Kann ich dafür gesperrt werden?
+a2: Das Programm rührt Spielspeicher, Programmdateien und Anti-Cheat nicht an. Die Regeln machen die Publisher, deshalb kann niemand eine Garantie geben.
+q3: Was, wenn etwas schiefgeht?
+a3: Auf der Seite Rückgängig nimmst du Änderungen einzeln oder auf einmal zurück. Startet Windows nicht richtig, greift nach 15 Minuten die automatische Rücknahme, und die Rettungsdatei klappt auch ohne Programm.
+q4: Warum braucht es Administratorrechte?
+a4: Systemeinstellungen lassen sich nur so ändern. Umsehen und messen geht auch ohne.
+q5: Belastet es den PC beim Spielen?
+a5: Kaum. Im Infobereich überwacht es den PC nicht und läuft im Effizienzmodus.
+q6: Auf welchen Systemen läuft es?
+a6: Windows 10 und 11, Arch Linux und Verwandte sowie Debian 13 oder neuer.
+ft: KhetaFPS ist ein unabhängiges Programm. Es steht in keiner Verbindung zu Microsoft, NVIDIA oder einem Spielepublisher.
+ln: Sprache
+hm: Startseite
+up: Gültig ab: {d}
+at: Nutzungsbedingungen
+b1: Geltungsbereich
+b1s: Diese Bedingungen gelten für das Programm KhetaFPS und diese Website. Mit dem Herunterladen oder Benutzen des Programms nimmst du sie an. Bist du nicht einverstanden, benutze das Programm nicht.
+b2: Nutzung
+b2s: Das Programm ist kostenlos. Du darfst es auf allen eigenen Computern nutzen und unverändert und kostenlos weitergeben. Du darfst es nicht verkaufen und keine veränderte Version unter dem Namen KhetaFPS verbreiten. Nutze es auf fremden Computern nur mit Erlaubnis des Eigentümers.
+b3: Was das Programm tut
+b3s: Es ändert die Systemeinstellungen, die du auswählst. Der Spielmodus kann von selbst starten, wenn ein Spiel aus deiner Liste läuft; das kannst du abschalten.
+b4: Sichern und zurücknehmen
+b4s: Das Programm speichert vor jeder Änderung den alten Wert. Das ersetzt keine Sicherung deiner Dateien, darum musst du dich selbst kümmern. Gelöschte temporäre Dateien und entfernte Apps lassen sich auf der Seite Rückgängig nicht wiederherstellen.
+b5: Kein versprochenes Ergebnis
+b5s: Das Ergebnis hängt vom PC, vom Spiel und von den Treibern ab. Wir garantieren weder mehr FPS noch weniger Latenz.
+b6: Risiken
+b6s: Mit Warnung markierte Einstellungen, Änderungen im BIOS und an der Leistungsgrenze können zu Instabilität führen und die Garantie berühren. Darüber entscheidest du.
+b7: Spiele und Anti-Cheat
+b7s: Das Programm verändert weder Programmdateien noch Speicher der Spiele noch Anti-Cheat. Die eigene Einstellungsdatei eines Spiels ändert es nur, wenn du das wählst. Für die Einhaltung der Spielregeln bist du verantwortlich, für Entscheidungen der Publisher haften wir nicht.
+b8: Produkte anderer
+b8s: Windows, NVIDIA, PresentMon und die übrigen genannten Namen gehören ihren Inhabern. Für sie gelten deren eigene Bedingungen.
+b9: Haftung
+b9s: Das Programm wird so bereitgestellt, wie es ist. Soweit gesetzlich zulässig, haften wir nicht für Schäden aus der Nutzung, etwa Datenverlust oder Zeitausfall. Das gilt nicht, wo das Gesetz es verbietet, etwa bei Vorsatz oder grober Fahrlässigkeit, und berührt deine Verbraucherrechte nicht.
+b10: Änderungen
+b10s: Wir können das Programm und diese Bedingungen ändern oder die Verbreitung einstellen. Geänderte Bedingungen gelten für Versionen, die nach ihrer Veröffentlichung heruntergeladen werden.
+b11: Anwendbares Recht
+b11s: Es gilt ungarisches Recht. Lebst du als Verbraucher in einem anderen Land, behältst du auch dessen zwingenden Schutz. Bei Abweichungen zählt der ungarische Text.
+vt: Datenschutz
+v1: Das Programm
+v1s: Es sammelt und sendet keine Daten über dich und hat keine Konten. Einstellungen, Messungen und das Protokoll zum Zurücknehmen bleiben auf deinem PC.
+v2: Netzwerkmessungen
+v2s: Es nutzt das Internet nur, wenn du eine Netzwerkmessung startest. Dann verbindet es sich mit öffentlichen Servern, etwa dem Geschwindigkeitstest von Cloudflare und DNS-Servern. Diese sehen deine IP-Adresse.
+v3: Diese Website
+v3s: Sie nutzt keine Cookies, keine Besuchermessung und keine Werbung. Dein Browser merkt sich die gewählte Sprache. Der PC-Test läuft im Browser, das Ergebnis verlässt deinen PC nicht.
+v4: Hosting
+v4s: Der Hosting-Anbieter dieser Seite kann aus technischen Gründen deine IP-Adresse und die abgerufenen Seiten protokollieren. Dafür gilt dessen eigene Datenschutzerklärung.
+e0: Die Durchschnitts-FPS verschweigen das Ruckeln
+es: Beide Spuren zeichnen gleich viele Bilder pro Sekunde. In der oberen kommen einige zu spät, und das spürst du als Ruckeln. Deshalb misst KhetaFPS auch die 1% Low.
+e1: Ungleichmäßige Bilder
+e2: Gleichmäßige Bilder
+e3: Noch einmal abspielen
+e4: Eine Veranschaulichung, kein Messergebnis

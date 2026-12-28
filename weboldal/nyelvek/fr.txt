@@ -1,0 +1,117 @@
+ld: Programme gratuit pour régler Windows et Linux pour le jeu. 188 réglages, mesures, liste BIOS, et chaque modification peut être annulée.
+n1: Fonctions
+n3: Test du PC
+n4: Questions
+dl: Télécharger
+h1: Réglez votre PC pour le jeu, et annulez ce que vous voulez
+hs: KhetaFPS modifie ce qui prend de la puissance à votre jeu. Chaque ancienne valeur est enregistrée : un clic suffit pour revenir en arrière.
+h2: Essayer le test du PC
+tr: Votre écran en ce moment : {hz} Hz, {ms} ms par image
+p1: Tout peut être annulé
+p1s: Un par un ou tout d'un coup. Si vous ne confirmez pas après le redémarrage que tout va bien, tout revient seul.
+p2: Vous voyez ce qui va changer
+p2s: Chaque réglage indique la valeur exacte, le risque et si son effet est prouvé.
+p3: L'anti-triche reste intact
+p3s: Il ne modifie ni les programmes des jeux ni leur mémoire. Il ne coupe pas non plus l'antivirus, le pare-feu ou les mises à jour.
+p4: Aucune collecte de données
+p4s: Pas de compte, pas d'inscription. Vos réglages restent sur votre PC.
+k0: Voyez l'intérieur
+f0: Ce qu'il contient
+f1: 188 réglages Windows dans dix domaines, avec trois profils prêts. 13 sous Linux.
+f2: Fait passer les programmes de fond après le jeu, puis rétablit tout à la fin.
+f3: Mesure les FPS, le 1% low, la latence et le minuteur, avant et après.
+f4: Trouve ce qui freine votre PC, comme une mémoire lente ou une fréquence d'écran trop basse.
+f5: Une liste de tâches pour votre carte mère. Il n'écrit jamais dans le BIOS, il montre seulement ce qui mérite un changement.
+f6: Ping, perte de paquets, régions des serveurs et DNS le plus rapide.
+f7: Fichiers temporaires, programmes au démarrage et applications préinstallées.
+f8: Chaque étape dans une liste avec l'ancienne valeur. Cela marche même si le programme ne démarre plus.
+s0: Quatre étapes avant la première partie
+s1: Téléchargez-le
+s1s: Un seul fichier, rien à installer.
+s2: Vérifiez votre PC
+s2s: Vous voyez ce qui le freine et ce qui mérite un changement dans le BIOS.
+s3: Choisissez un profil
+s3s: Commencez par Équilibré et parcourez la liste avant de l'appliquer.
+s4: Mesurez
+s4s: Mesurez avant et après dans la même scène. Si cela n'a rien apporté, annulez.
+c0: Ce que votre navigateur voit de votre PC
+cs: Une mesure de cinq secondes. Le résultat reste sur votre PC, nous ne l'envoyons nulle part.
+cb: Lancer le test du PC
+c1: Fréquence d'affichage
+c2: Image la plus longue
+c3: Threads du processeur
+c4: Mémoire
+c5: Carte graphique
+c6: Écran
+cn: Le navigateur ne le dit pas
+ca: Si votre écran dépasse 60 Hz, changez la fréquence dans les paramètres d'affichage avancés.
+co: La fréquence est bonne. La page de vérification du programme examine le reste.
+cl: Il y a eu une saccade pendant la mesure. Fermez les autres onglets et recommencez.
+d0: Gratuit
+ds: Pas d'abonnement, pas de version payante, pas de publicité.
+dw: Windows peut signaler un éditeur inconnu, car le programme n'a pas de signature numérique. Après le téléchargement, vous pouvez comparer la somme de contrôle.
+d1: Somme de contrôle (SHA-256)
+t0: Quatre choses à vérifier sans aucun programme
+t1: La mémoire tourne-t-elle à pleine vitesse ?
+t1s: Dans beaucoup de PC, elle reste à la valeur d'usine. XMP ou EXPO dans le BIOS la passe à la vitesse inscrite sur la boîte.
+t2: Resizable BAR est-il activé ?
+t2s: Beaucoup de cartes récentes le gèrent et certains jeux en profitent. Il faut l'autoriser dans le BIOS et dans le pilote.
+t3: L'écran est-il sur le bon port ?
+t3s: Si le câble va à la carte mère, le jeu peut utiliser la puce graphique intégrée, plus faible.
+t4: Le PC chauffe-t-il trop ?
+t4s: Si les FPS baissent après un quart d'heure, la chaleur est souvent en cause. Enlever la poussière peut aider plus que n'importe quel réglage.
+q0: Questions fréquentes
+q1: Combien de FPS vais-je gagner ?
+a1: Personne ne peut le dire à l'avance. Sur un PC bien entretenu l'écart est faible, sur un PC mal réglé il peut être grand. C'est pourquoi la mesure est intégrée.
+q2: Puis-je être banni à cause de lui ?
+a2: Le programme ne touche ni à la mémoire des jeux, ni à leurs fichiers, ni à l'anti-triche. Les éditeurs fixent leurs règles, personne ne peut donc donner de garantie.
+q3: Et si quelque chose se passe mal ?
+a3: Sur la page Annulation, vous revenez en arrière un par un ou tout d'un coup. Si Windows démarre mal, l'annulation automatique agit après 15 minutes, et le fichier de secours marche sans le programme.
+q4: Pourquoi demande-t-il les droits d'administrateur ?
+a4: Les réglages du système ne se modifient qu'ainsi. On peut regarder et mesurer sans eux.
+q5: Charge-t-il le PC pendant le jeu ?
+a5: À peine. Dans la zone de notification, il ne surveille pas le PC et tourne en mode économe.
+q6: Sur quels systèmes fonctionne-t-il ?
+a6: Windows 10 et 11, Arch Linux et ses dérivés, ainsi que Debian 13 ou plus récent.
+ft: KhetaFPS est un programme indépendant. Il n'est lié ni à Microsoft, ni à NVIDIA, ni à un éditeur de jeux.
+ln: Langue
+hm: Accueil
+up: En vigueur : {d}
+at: Conditions d'utilisation
+b1: Champ d'application
+b1s: Ces conditions s'appliquent au programme KhetaFPS et à ce site. En téléchargeant ou en utilisant le programme, vous les acceptez. Si vous n'êtes pas d'accord, ne l'utilisez pas.
+b2: Utilisation
+b2s: Le programme est gratuit. Vous pouvez l'utiliser sur tous vos ordinateurs et le transmettre sans modification et gratuitement. Vous ne pouvez pas le vendre ni diffuser une version modifiée sous le nom KhetaFPS. Sur l'ordinateur d'une autre personne, utilisez-le seulement avec son accord.
+b3: Ce que fait le programme
+b3s: Il modifie les réglages du système que vous choisissez. Le mode jeu peut démarrer seul quand un jeu de votre liste est lancé ; vous pouvez désactiver cela.
+b4: Enregistrement et annulation
+b4s: Le programme enregistre l'ancienne valeur avant chaque modification. Cela ne remplace pas une sauvegarde de vos fichiers, qui vous revient. Les fichiers temporaires effacés et les applications supprimées ne peuvent pas être rétablis sur la page Annulation.
+b5: Aucun résultat promis
+b5s: Le résultat dépend du PC, du jeu et des pilotes. Nous ne garantissons ni plus de FPS ni moins de latence.
+b6: Risques
+b6s: Les réglages marqués d'un avertissement, les changements dans le BIOS et la limite de puissance peuvent causer une instabilité et toucher la garantie. La décision vous revient.
+b7: Jeux et anti-triche
+b7s: Le programme ne modifie ni les fichiers de programme des jeux, ni leur mémoire, ni l'anti-triche. Il ne change le fichier de réglages d'un jeu que si vous le choisissez. Le respect des règles des jeux vous revient, et nous ne répondons pas des décisions des éditeurs.
+b8: Produits de tiers
+b8s: Windows, NVIDIA, PresentMon et les autres noms cités appartiennent à leurs propriétaires. Leurs propres conditions s'y appliquent.
+b9: Responsabilité
+b9s: Le programme est fourni en l'état. Dans la mesure permise par la loi, nous ne répondons pas des dommages liés à son utilisation, comme une perte de données ou de temps. Cela ne limite pas la responsabilité là où la loi l'interdit, comme en cas de faute intentionnelle ou lourde, et ne touche pas à vos droits de consommateur.
+b10: Modifications
+b10s: Nous pouvons modifier le programme et ces conditions, ou cesser la diffusion. Les conditions modifiées s'appliquent aux versions téléchargées après leur publication.
+b11: Droit applicable
+b11s: Le droit hongrois s'applique. Si vous êtes consommateur dans un autre pays, vous gardez aussi sa protection impérative. En cas de différence, le texte hongrois fait foi.
+vt: Confidentialité
+v1: Le programme
+v1s: Il ne collecte et n'envoie aucune donnée sur vous et n'a pas de comptes. Vos réglages, vos mesures et le journal d'annulation restent sur votre PC.
+v2: Mesures réseau
+v2s: Il n'utilise internet que si vous lancez une mesure réseau. Il se connecte alors à des serveurs publics, comme le test de vitesse de Cloudflare et des serveurs DNS. Ceux-ci voient votre adresse IP.
+v3: Ce site
+v3s: Il n'utilise ni cookies, ni mesure d'audience, ni publicité. Votre navigateur retient la langue choisie. Le test du PC s'exécute dans votre navigateur et le résultat ne quitte pas votre PC.
+v4: Hébergement
+v4s: L'hébergeur de ce site peut enregistrer, pour des raisons techniques, votre adresse IP et les pages demandées. Sa propre politique de confidentialité s'y applique.
+e0: Les FPS moyens cachent les saccades
+es: Les deux pistes dessinent autant d'images par seconde. Dans celle du haut, quelques-unes arrivent en retard, et vous le ressentez comme des saccades. C'est pourquoi KhetaFPS mesure aussi le 1% low.
+e1: Images irrégulières
+e2: Images régulières
+e3: Rejouer
+e4: Une illustration, pas un résultat mesuré

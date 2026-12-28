@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=KhetaFPS
+Comment=Tune the PC for games, with full undo
+Comment[hu]=Játékra hangolja a gépet, és mindent vissza tud vonni
+Exec=khetafps
+Icon=khetafps
+Categories=Game;Settings;

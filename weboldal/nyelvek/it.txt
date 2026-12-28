@@ -1,0 +1,117 @@
+ld: Programma gratuito per ottimizzare Windows e Linux per i giochi. 188 impostazioni, misure, lista BIOS, e ogni modifica si può annullare.
+n1: Funzioni
+n3: Test del PC
+n4: Domande
+dl: Scarica
+h1: Regola il PC per i giochi e annulla quello che vuoi
+hs: KhetaFPS cambia ciò che toglie potenza al tuo gioco. Salva ogni valore precedente, così torni indietro con un clic.
+h2: Prova il test del PC
+tr: Il tuo schermo ora: {hz} Hz, {ms} ms per fotogramma
+p1: Tutto si può annullare
+p1s: Una modifica alla volta o tutte insieme. Se dopo il riavvio non confermi che va tutto bene, si ripristina da solo.
+p2: Vedi prima cosa cambia
+p2s: Ogni impostazione mostra il valore esatto, il rischio e se l'effetto è dimostrato.
+p3: Non tocca l'anti-cheat
+p3s: Non modifica i programmi dei giochi né la loro memoria. Non disattiva nemmeno antivirus, firewall o aggiornamenti.
+p4: Non raccoglie dati
+p4s: Nessun account, nessuna registrazione. Le tue impostazioni restano sul tuo PC.
+k0: Guardalo da dentro
+f0: Cosa contiene
+f1: 188 impostazioni di Windows in dieci aree, con tre profili pronti. 13 su Linux.
+f2: Mentre giochi mette in secondo piano gli altri programmi e alla fine ripristina tutto.
+f3: Misura FPS, 1% low, latenza e timer, prima e dopo.
+f4: Trova ciò che frena il PC, come memoria lenta o una frequenza dello schermo troppo bassa.
+f5: Una lista di cose da fare per la tua scheda madre. Non scrive mai nel BIOS, mostra solo cosa conviene cambiare.
+f6: Ping, perdita di pacchetti, regioni dei server e il DNS più veloce.
+f7: File temporanei, programmi in avvio automatico e app preinstallate.
+f8: Ogni passaggio in un elenco con il vecchio valore. Funziona anche se il programma non si avvia più.
+s0: Quattro passi fino alla prima partita
+s1: Scaricalo
+s1s: Un solo file, niente da installare.
+s2: Controlla il PC
+s2s: Vedi cosa lo frena e cosa conviene cambiare nel BIOS.
+s3: Scegli un profilo
+s3s: Inizia da Bilanciato e leggi l'elenco prima di applicarlo.
+s4: Misura
+s4s: Misura prima e dopo nella stessa scena. Se non è servito, annulla.
+c0: Cosa vede il browser del tuo PC
+cs: Una misura di cinque secondi. Il risultato resta sul tuo PC, non lo inviamo da nessuna parte.
+cb: Avvia il test
+c1: Frequenza di aggiornamento
+c2: Fotogramma più lungo
+c3: Thread del processore
+c4: Memoria
+c5: Scheda video
+c6: Schermo
+cn: Il browser non lo dice
+ca: Se il monitor supera i 60 Hz, cambialo nelle impostazioni avanzate dello schermo.
+co: La frequenza va bene. Il resto lo verifica la pagina di controllo del programma.
+cl: Durante la misura c'è stato uno scatto. Chiudi le altre schede e riprova.
+d0: Gratis
+ds: Nessun abbonamento, nessuna versione a pagamento, nessuna pubblicità.
+dw: Windows può avvisare che l'autore è sconosciuto, perché il programma non è firmato digitalmente. Dopo il download puoi confrontare il codice di controllo.
+d1: Codice di controllo (SHA-256)
+t0: Quattro cose da controllare senza alcun programma
+t1: La memoria lavora alla velocità piena?
+t1s: In molti PC resta al valore predefinito. XMP o EXPO nel BIOS la porta alla velocità scritta sulla confezione.
+t2: Resizable BAR è attivo?
+t2s: Molte schede recenti lo supportano e alcuni giochi ne traggono vantaggio. Va attivato nel BIOS e nel driver.
+t3: Il monitor è nella porta giusta?
+t3s: Se il cavo va alla scheda madre, il gioco può usare la grafica integrata, più debole.
+t4: Il PC scalda troppo?
+t4s: Se gli FPS calano dopo un quarto d'ora, spesso la causa è il calore. Togliere la polvere può aiutare più di qualsiasi impostazione.
+q0: Domande frequenti
+q1: Quanti FPS in più avrò?
+a1: Nessuno può dirlo in anticipo. Su un PC ben tenuto la differenza è piccola, su uno mal configurato può essere grande. Per questo la misura è inclusa.
+q2: Posso essere bannato per questo?
+a2: Il programma non tocca la memoria dei giochi, i loro file di programma né l'anti-cheat. Le regole le scrivono gli editori, quindi nessuno può dare garanzie.
+q3: E se qualcosa va storto?
+a3: Nella pagina di annullamento puoi tornare indietro una modifica alla volta o tutte insieme. Se Windows non si avvia bene, dopo 15 minuti interviene l'annullamento automatico, e il file di emergenza funziona senza il programma.
+q4: Perché chiede i diritti di amministratore?
+a4: Le impostazioni di sistema si cambiano solo così. Guardare e misurare si può anche senza.
+q5: Appesantisce il PC mentre gioco?
+a5: Quasi per niente. Nell'area di notifica non controlla il PC e lavora in modalità efficienza.
+q6: Su quali sistemi funziona?
+a6: Windows 10 e 11, Arch Linux e derivate, e Debian 13 o successivo.
+ft: KhetaFPS è un programma indipendente. Non è collegato a Microsoft, NVIDIA o a editori di giochi.
+ln: Lingua
+hm: Pagina iniziale
+up: In vigore dal: {d}
+at: Condizioni d'uso
+b1: Ambito
+b1s: Queste condizioni valgono per il programma KhetaFPS e per questo sito. Scaricando o usando il programma le accetti. Se non sei d'accordo, non usarlo.
+b2: Uso
+b2s: Il programma è gratuito. Puoi usarlo su tutti i tuoi computer e condividerlo gratis e senza modifiche. Non puoi venderlo né distribuire una versione modificata con il nome KhetaFPS. Sul computer di altri usalo solo con il permesso del proprietario.
+b3: Cosa fa il programma
+b3s: Cambia le impostazioni di sistema che scegli tu. La modalità gioco può avviarsi da sola quando è in esecuzione un gioco del tuo elenco; puoi disattivarlo.
+b4: Salvataggio e annullamento
+b4s: Il programma salva il vecchio valore prima di ogni modifica. Questo non sostituisce una copia di sicurezza dei tuoi file, che spetta a te. I file temporanei eliminati e le app rimosse non si possono recuperare nella pagina di annullamento.
+b5: Nessun risultato promesso
+b5s: Il risultato dipende dal PC, dal gioco e dai driver. Non garantiamo più FPS né meno latenza.
+b6: Rischi
+b6s: Le impostazioni con avviso, le modifiche al BIOS e al limite di potenza possono causare instabilità e incidere sulla garanzia. La decisione è tua.
+b7: Giochi e anti-cheat
+b7s: Il programma non modifica i file di programma dei giochi, la loro memoria né l'anti-cheat. Cambia il file di impostazioni di un gioco solo se lo scegli. Rispettare le regole dei giochi spetta a te, e non rispondiamo delle decisioni degli editori.
+b8: Prodotti di altri
+b8s: Windows, NVIDIA, PresentMon e gli altri nomi citati appartengono ai rispettivi proprietari. Per essi valgono le loro condizioni.
+b9: Responsabilità
+b9s: Il programma è fornito così com'è. Nei limiti consentiti dalla legge non rispondiamo dei danni derivanti dall'uso, come perdita di dati o di tempo. Ciò non limita la responsabilità dove la legge lo vieta, come in caso di dolo o colpa grave, e non tocca i tuoi diritti di consumatore.
+b10: Modifiche
+b10s: Possiamo cambiare il programma e queste condizioni, o interromperne la distribuzione. Le condizioni modificate valgono per le versioni scaricate dopo la pubblicazione.
+b11: Legge applicabile
+b11s: Si applica la legge ungherese. Se sei un consumatore e vivi in un altro paese, mantieni anche la sua tutela obbligatoria. In caso di differenze vale il testo ungherese.
+vt: Privacy
+v1: Il programma
+v1s: Non raccoglie e non invia dati su di te e non ha account. Impostazioni, misure e registro delle modifiche restano sul tuo PC.
+v2: Misure di rete
+v2s: Usa internet solo quando avvii una misura di rete. In quel caso si collega a server pubblici, come il test di velocità di Cloudflare e i server DNS. Questi vedono il tuo indirizzo IP.
+v3: Questo sito
+v3s: Non usa cookie, statistiche sulle visite o pubblicità. Il browser ricorda la lingua scelta. Il test del PC gira nel browser e il risultato non lascia il tuo PC.
+v4: Hosting
+v4s: Il fornitore che ospita questo sito può registrare per motivi tecnici il tuo indirizzo IP e le pagine richieste. Vale la sua informativa sulla privacy.
+e0: Gli FPS medi nascondono gli scatti
+es: Le due corsie disegnano gli stessi fotogrammi al secondo. In quella in alto alcuni arrivano tardi, e li senti come scatti. Per questo KhetaFPS misura anche l'1% low.
+e1: Fotogrammi irregolari
+e2: Fotogrammi regolari
+e3: Riproduci di nuovo
+e4: Un'illustrazione, non un risultato misurato
