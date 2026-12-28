@@ -15,6 +15,9 @@ portugál (brazil), román, cseh, török, orosz, szlovák, ukrán, kínai (egys
 Minden módosítás előtt elmenti a régi értéket. Windowson, ha újraindítás után 15 percen belül nem erősíted meg,
 hogy minden működik, magától visszavonja az utolsó módosításokat.
 
+Nyílt forráskódú. Az itt lévő kód a [GPL-3.0](LICENSE) licenc szerint használható, módosítható és továbbadható.
+Copyright (C) 2026 Khetaforlife
+
 ## English
 
 Tunes the PC for games and can undo every change. Windows 10/11, Arch and Debian (13+).
@@ -29,6 +32,9 @@ Portuguese (Brazil), Romanian, Czech, Turkish, Russian, Slovak, Ukrainian, Chine
 
 The old value is saved before every change. On Windows, if you do not confirm within 15 minutes of a restart that
 everything works, it undoes the last changes by itself.
+
+Open source. You may use, change and share the code in this repository under the [GPL-3.0](LICENSE) license.
+Copyright (C) 2026 Khetaforlife
 
 ## Fejlesztőknek / For developers
 
